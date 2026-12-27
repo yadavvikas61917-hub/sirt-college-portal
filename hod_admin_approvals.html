@@ -696,11 +696,12 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
 
 
-            sb.auth.onAuthStateChange((event) => {
+                  sb.auth.onAuthStateChange((event) => {
         if (event === 'SIGNED_OUT') {
           window.location.href = LOGIN_URL;
         }
       });
+      
       
 
 
