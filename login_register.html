@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login & Register — SIRT College Portal</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#690008',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#8B1A1A',
+        'light-on-primary-container': '#FF9A91',
+        'light-secondary': '#805600',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FDC267',
+        'light-on-secondary-container': '#754E00',
+        'light-tertiary': '#003450',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#004C71',
+        'light-on-tertiary-container': '#86BCE7',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F6',
+        'light-on-background': '#201A18',
+        'light-surface': '#FFF8F6',
+        'light-surface-dim': '#E4D7D4',
+        'light-surface-bright': '#FFF8F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FEF1ED',
+        'light-surface-container': '#F8EBE7',
+        'light-surface-container-high': '#F2E5E1',
+        'light-surface-container-highest': '#EDE0DC',
+        'light-on-surface': '#201A18',
+        'light-surface-variant': '#FDDBD7',
+        'light-on-surface-variant': '#58413F',
+        'light-outline': '#8C716E',
+        'light-outline-variant': '#E0BFBC',
+        'light-inverse-surface': '#362F2C',
+        'light-inverse-on-surface': '#FBEEEA',
+        'light-inverse-primary': '#FFB3AC',
+        'light-gold': '#765B00',
+        'light-on-gold': '#FFFFFF',
+        'light-gold-container': '#FFDF94',
+        'light-on-gold-container': '#251A00',
+        'light-success': '#0B6D36',
+        'light-on-success': '#FFFFFF',
+        'light-success-container': '#9EF6B0',
+        'light-on-success-container': '#00210B',
+        'light-warning': '#9B4500',
+        'light-on-warning': '#FFFFFF',
+        'light-warning-container': '#FFDBCA',
+        'light-on-warning-container': '#331200',
+        'dark-primary': '#FFB3AC',
+        'dark-on-primary': '#680007',
+        'dark-primary-container': '#8B1A1A',
+        'dark-on-primary-container': '#FF9A91',
+        'dark-secondary': '#F7BC62',
+        'dark-on-secondary': '#442C00',
+        'dark-secondary-container': '#875A00',
+        'dark-on-secondary-container': '#FFDBA9',
+        'dark-tertiary': '#96CCF8',
+        'dark-on-tertiary': '#00344F',
+        'dark-tertiary-container': '#004C71',
+        'dark-on-tertiary-container': '#86BCE7',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#181210',
+        'dark-on-background': '#EDE0DC',
+        'dark-surface': '#181210',
+        'dark-surface-dim': '#181210',
+        'dark-surface-bright': '#3F3835',
+        'dark-surface-container-lowest': '#120D0B',
+        'dark-surface-container-low': '#201A18',
+        'dark-surface-container': '#241E1C',
+        'dark-surface-container-high': '#2F2926',
+        'dark-surface-container-highest': '#3A3331',
+        'dark-on-surface': '#EDE0DC',
+        'dark-surface-variant': '#58413F',
+        'dark-on-surface-variant': '#E0BFBC',
+        'dark-outline': '#A78A87',
+        'dark-outline-variant': '#58413F',
+        'dark-inverse-surface': '#EDE0DC',
+        'dark-inverse-on-surface': '#362F2C',
+        'dark-inverse-primary': '#AC322E',
+        'dark-gold': '#EEC148',
+        'dark-on-gold': '#3E2E00',
+        'dark-gold-container': '#594400',
+        'dark-on-gold-container': '#FFDF94',
+        'dark-success': '#82D996',
+        'dark-on-success': '#003918',
+        'dark-success-container': '#005226',
+        'dark-on-success-container': '#9EF6B0',
+        'dark-warning': '#FFB68E',
+        'dark-on-warning': '#532200',
+        'dark-warning-container': '#763300',
+        'dark-on-warning-container': '#FFDBCA',
+      }
+    }
+  }
+};
+</script>
+</head>
+<body class="light">
+
+  <!-- Authentication Header -->
+  <header class="bg-light-primary text-light-on-primary py-4 text-center">
+    <div class="max-w-[390px] mx-auto px-4">
+      <h1 class="text-2xl font-bold">SIRT College Portal</h1>
+      <p class="text-light-on-primary/80 mt-1">Login or Register to continue</p>
+    </div>
+  </header>
+
+  <!-- Auth Container -->
+  <main class="min-h-screen bg-light-surface px-4 py-8">
+    <div class="max-w-[390px] mx-auto">
+
+      <!-- Tabs -->
+      <div class="border-b light-outline/50 pb-4 mb-6">
+        <button id="loginTab" class="tab-active text-left w-full py-3 text-body-md font-body transition-college" data-tab="login">Login</button>
+        <button id="registerTab" class="text-left w-full py-3 text-body-md font-body transition-college" data-tab="register">Register</button>
+      </div>
+
+      <!-- Login Form -->
+      <form id="loginForm" class="form-container" data-tab="login">
+        <div class="space-y-4">
+          <div>
+            <label class="label-sm font-body text-light-on-surface/80 mb-2">Enrollment Number</label>
+            <input type="text" placeholder="SIRT-CSE-24xxx" class="input-field-text w-full border border-light-outline/50 rounded-lg px-4 py-3 bg-light-surface-low focus:border-light-primary focus:outline-none transition-college">
+          </div>
+          <div>
+            <label class="label-sm font-body text-light-on-surface/80 mb-2">Password</label>
+            <input type="password" placeholder="••••••••" class="input-field-text w-full border border-light-outline/50 rounded-lg px-4 py-3 bg-light-surface-low focus:border-light-primary focus:outline-none transition-college">
+          </div>
+          <button type="submit" class="btn-primary w-full py-3 font-body text-lg">Login</button>
+          <p class="text-light-on-surface/60 text-sm text-right">
+            <a href="#" class="font-body font-light hover:text-light-primary transition-college">Forgot password?</a>
+          </p>
+        </div>
+      </form>
+
+      <!-- Register Form -->
+      <form id="registerForm" class="form-container hidden" data-tab="register">
+        <div class="space-y-4">
+          <div>
+            <label class="label-sm font-body text-light-on-surface/80 mb-2">Full Name</label>
+            <input type="text" placeholder="Your Full Name" class="input-field-text w-full border border-light-outline/50 rounded-lg px-4 py-3 bg-light-surface-low focus:border-light-primary focus:outline-none transition-college">
+          </div>
+          <div>
+            <label class="label-sm font-body text-light-on-surface/80 mb-2">Enrollment Number</label>
+            <input type="text" placeholder="SIRT-CSE-24xxx" class="input-field-text w-full border border-light-outline/50 rounded-lg px-4 py-3 bg-light-surface-low focus:border-light-primary focus:outline-none transition-college">
+          </div>
+          <div>
+            <label class="label-sm font-body text-light-on-surface/80 mb-2">Email</label>
+            <input type="email" placeholder="name@sirtbhopal.edu.in" class="input-field-text w-full border border-light-outline/50 rounded-lg px-4 py-3 bg-light-surface-low focus:border-light-primary focus:outline-none transition-college">
+          </div>
+          <div>
+            <label class="label-sm font-body text-light-on-surface/80 mb-2">Password</label>
+            <input type="password" placeholder="••••••••" class="input-field-text w-full border border-light-outline/50 rounded-lg px-4 py-3 bg-light-surface-low focus:border-light-primary focus:outline-none transition-college">
+          </div>
+          <button type="submit" class="btn-primary w-full py-3 font-body text-lg">Register</button>
+          <p class="text-light-on-surface/60 text-sm text-right">
+            <a href="#" class="font-body font-light hover:text-light-primary transition-college">Already have an account? Login</a>
+          </p>
+        </div>
+      </form>
+
+    </div>
+  </main>
+
+  <script>
+    // Tab switching
+    document.querySelectorAll('[data-tab]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('[data-tab]').forEach(b => b.classList.remove('tab-active'));
+        btn.classList.add('tab-active');
+
+        const target = btn.dataset.tab;
+        document.querySelectorAll('.form-container').forEach(f => f.classList.add('hidden'));
+        document.querySelector(`.form-container[data-tab="${target}"]`).classList.remove('hidden');
+      });
+    });
+
+    // Initialize first tab
+    document.querySelector('[data-tab="login"]').click();
+
+    // Form submissions
+    document.getElementById('loginForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const enroll = e.target.enrollment.value;
+      const password = e.target.password.value;
+      alert(`Login successful! Welcome, ${enroll}`);
+    });
+
+    document.getElementById('registerForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = e.target.name.value;
+      const enroll = e.target.enrollment.value;
+      const email = e.target.email.value;
+      const password = e.target.password.value;
+      alert(`Registration successful! Welcome, ${name}. Your enrollment: ${enroll}`);
+    });
+  </script>
+</body>
+</html>

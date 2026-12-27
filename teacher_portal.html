@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teacher Portal — SIRT College</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#690008', 'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#8B1A1A', 'light-on-primary-container': '#FF9A91',
+        'light-secondary': '#805600', 'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FDC267', 'light-on-secondary-container': '#754E00',
+        'light-tertiary': '#003450', 'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#004C71', 'light-on-tertiary-container': '#86BCE7',
+        'light-error': '#BA1A1A', 'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6', 'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F6', 'light-on-background': '#201A18',
+        'light-surface': '#FFF8F6', 'light-surface-dim': '#E4D7D4',
+        'light-surface-bright': '#FFF8F6', 'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FEF1ED', 'light-surface-container': '#F8EBE7',
+        'light-surface-container-high': '#F2E5E1', 'light-surface-container-highest': '#EDE0DC',
+        'light-on-surface': '#201A18', 'light-surface-variant': '#FDDBD7',
+        'light-on-surface-variant': '#58413F', 'light-outline': '#8C716E',
+        'light-outline-variant': '#E0BFBC', 'light-inverse-surface': '#362F2C',
+        'light-inverse-on-surface': '#FBEEEA', 'light-inverse-primary': '#FFB3AC',
+        'light-gold': '#765B00', 'light-on-gold': '#FFFFFF',
+        'light-gold-container': '#FFDF94', 'light-on-gold-container': '#251A00',
+        'light-success': '#0B6D36', 'light-on-success': '#FFFFFF',
+        'light-success-container': '#9EF6B0', 'light-on-success-container': '#00210B',
+        'light-warning': '#9B4500', 'light-on-warning': '#FFFFFF',
+        'light-warning-container': '#FFDBCA', 'light-on-warning-container': '#331200',
+        'dark-primary': '#FFB3AC', 'dark-on-primary': '#680007',
+        'dark-primary-container': '#8B1A1A', 'dark-on-primary-container': '#FF9A91',
+        'dark-secondary': '#F7BC62', 'dark-on-secondary': '#442C00',
+        'dark-secondary-container': '#875A00', 'dark-on-secondary-container': '#FFDBA9',
+        'dark-tertiary': '#96CCF8', 'dark-on-tertiary': '#00344F',
+        'dark-tertiary-container': '#004C71', 'dark-on-tertiary-container': '#86BCE7',
+        'dark-error': '#FFB4AB', 'dark-on-error': '#690005',
+        'dark-error-container': '#93000A', 'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#181210', 'dark-on-background': '#EDE0DC',
+        'dark-surface': '#181210', 'dark-surface-dim': '#181210',
+        'dark-surface-bright': '#3F3835', 'dark-surface-container-lowest': '#120D0B',
+        'dark-surface-container-low': '#201A18', 'dark-surface-container': '#241E1C',
+        'dark-surface-container-high': '#2F2926', 'dark-surface-container-highest': '#3A3331',
+        'dark-on-surface': '#EDE0DC', 'dark-surface-variant': '#58413F',
+        'dark-on-surface-variant': '#E0BFBC', 'dark-outline': '#A78A87',
+        'dark-outline-variant': '#58413F', 'dark-inverse-surface': '#EDE0DC',
+        'dark-inverse-on-surface': '#362F2C', 'dark-inverse-primary': '#AC322E',
+        'dark-gold': '#EEC148', 'dark-on-gold': '#3E2E00',
+        'dark-gold-container': '#594400', 'dark-on-gold-container': '#FFDF94',
+        'dark-success': '#82D996', 'dark-on-success': '#003918',
+        'dark-success-container': '#005226', 'dark-on-success-container': '#9EF6B0',
+        'dark-warning': '#FFB68E', 'dark-on-warning': '#532200',
+        'dark-warning-container': '#763300', 'dark-on-warning-container': '#FFDBCA',
+      }
+    }
+  }
+};
+</script>
+</head>
+<body class="light">
+
+  <nav class="bg-light-primary/90 backdrop-blur-md border-b border-light-outline/50">
+    <div class="max-w-[390px] mx-auto px-4 py-3">
+      <div class="flex items-center gap-2">
+        <img src="logo.svg" alt="SIRT Logo" class="h-8 w-auto">
+        <span class="text-light-on-primary text-lg font-bold">SIRT Bhopal</span>
+      </div>
+      <div class="hidden sm:flex items-center gap-6">
+        <a href="#" class="text-light-on-primary/80 hover:text-light-on-primary transition-college">Home</a>
+        <a href="#" class="text-light-on-primary/80 hover:text-light-on-primary transition-college">Courses</a>
+        <a href="#" class="text-light-on-primary/80 hover:text-light-on-primary transition-college">Faculty</a>
+      </div>
+      <div class="flex items-center gap-3">
+        <button class="btn-primary text-sm">Faculty Login</button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="min-h-screen bg-light-surface px-4 py-8">
+    <div class="max-w-[390px] mx-auto">
+
+      <div class="card-elevated p-6 mb-8">
+        <h2 class="title-lg text-light-primary mb-4">Faculty Dashboard</h2>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
+          <div class="p-4 border border-light-outline/50 rounded-lg">
+            <h3 class="text-sm text-light-on-surface/60 mb-2">Total Classes</h3>
+            <p class="display-lg text-light-primary font-bold">42</p>
+          </div>
+          <div class="p-4 border border-light-outline/50 rounded-lg">
+            <h3 class="text-sm text-light-on-surface/60 mb-2">Students</h3>
+            <p class="display-lg text-light-primary font-bold">187</p>
+          </div>
+          <div class="p-4 border border-light-outline/50 rounded-lg">
+            <h3 class="text-sm text-light-on-surface/60 mb-2">Attendance Rate</h3>
+            <p class="display-lg text-success font-bold">94%</p>
+          </div>
+          <div class="p-4 border border-light-outline/50 rounded-lg">
+            <h3 class="text-sm text-light-on-surface/60 mb-2">Approvals Pending</h3>
+            <p class="display-lg text-warning font-bold">5</p>
+          </div>
+        </div>
+
+        <div class="space-y-4">
+          <div>
+            <h3 class="title-md text-light-primary mb-3">Recent Attendance</h3>
+            <div class="space-y-3 max-h-[200px] overflow-y-auto">
+              <div class="p-3 border-light-outline/50 rounded-lg">
+                <div class="flex justify-between items-center">
+                  <span class="body-sm text-light-on-surface/70">CSE 2nd Sem</span>
+                  <span class="body-sm text-light-primary">95%</span>
+                </div>
+                <div class="w-full h-2 rounded-full bg-light-surface-low mt-1">
+                  <div class="h-full rounded-full bg-success w-95" style="transition: width 0.5s ease;"></div>
+                </div>
+              </div>
+              <div class="p-3 border-light-outline/50 rounded-lg">
+                <div class="flex justify-between items-center">
+                  <span class="body-sm text-light-on-surface/70">IT 4th Sem</span>
+                  <span class="body-sm text-light-primary">89%</span>
+                </div>
+                <div class="w-full h-2 rounded-full bg-light-surface-low mt-1">
+                  <div class="h-full rounded-full bg-primary w-78" style="transition: width 0.5s ease;"></div>
+                </div>
+              </div>
+              <div class="p-3 border-light-outline/50 rounded-lg">
+                <div class="flex justify-between items-center">
+                  <span class="body-sm text-light-on-surface/70">ECE 3rd Sem</span>
+                  <span class="body-sm text-light-primary">92%</span>
+                </div>
+                <div class="w-full h-2 rounded-full bg-light-surface-low mt-1">
+                  <div class="h-full rounded-full bg-primary w-91" style="transition: width 0.5s ease;"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <h3 class="title-md text-light-primary mb-3">HOD Approvals</h3>
+            <p class="body-md text-light-on-surface/80 mb-3">
+              There are <span class="text-warning font-bold">5</span> pending approvals for course materials and research papers.
+            </p>
+            <button class="btn-primary w-full py-2 small">View All Approvals</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <script>
+    document.documentElement.classList.toggle('light', true);
+    console.log('Teacher portal loaded');
+  </script>
+</body>
+</html>
