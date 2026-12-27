@@ -459,11 +459,16 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         return;
       }
       const routes = {
-        student: '../student-portal/StudentPortal.html',
-        teacher: '../teacher-portal/TeacherPortal.html',
-        hod: '../hod-admin/HodAdminDashboard.html',
-        placement: '../placement-portal/PlacementPortal.html'
-      };
+  student: './student_portal_docs.html',
+  teacher: './teacher_portal.html',
+  hod: './hod_admin_approvals.html',
+  placement: './placement_resume_portal.html'
+};
+      
+      
+
+
+      
       text.textContent = 'Authenticated! Opening your ' + currentRole + ' web portal...';
       setTimeout(() => { window.location.href = routes[currentRole]; }, 500);
     }
