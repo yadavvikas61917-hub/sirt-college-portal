@@ -244,7 +244,12 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       <!-- Auth Form -->
       <form id="auth-form" class="flex flex-col gap-gutter-md" onsubmit="handleAuthSubmit(event)" novalidate>
 
-        <!-- HOD Public Registration Blocked Notice -->
+       
+        
+        
+
+
+                <!-- HOD Public Registration Blocked Notice -->
         <div id="hod-register-notice" hidden class="p-gutter-md rounded-lg bg-light-warning-container text-light-on-warning-container font-body text-body-sm flex items-start gap-gutter-sm">
           <span class="material-symbols-outlined text-[20px] shrink-0 mt-0.5" aria-hidden="true">admin_panel_settings</span>
           <div class="flex flex-col gap-1">
@@ -254,6 +259,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </div>
 
         <div id="form-fields-wrapper" class="flex flex-col gap-gutter-md">
+
+
+
+          
 
           <!-- Register-only Full Name, Contact & Photo -->
           <div id="register-only-fields" hidden class="flex flex-col gap-gutter-md">
@@ -304,7 +313,12 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
             <label class="flex flex-col gap-gutter-xs">
               <span class="font-body text-label-lg text-light-on-surface">Section</span>
-              <select id="section-select" name="section" class="w-full min-h-[44px] px-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              
+              
+              <select id="section-select" name="section" class="w-full min-h-[44px] px-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary disabled:opacity-60 disabled:bg-light-surface-container-high">
+                
+
+                
                 <option value="A">Section A</option>
                 <option value="B" selected>Section B</option>
                 <option value="C">Section C</option>
@@ -328,6 +342,20 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             </p>
           </div>
 
+
+                  <!-- HOD Department Secret Code (Register + HOD only) -->
+        <div id="hod-code-box" hidden class="flex flex-col gap-gutter-xs p-gutter-md rounded bg-light-surface-container-low border border-light-primary/40">
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-body text-label-lg text-light-on-surface">HOD Department Secret Code</span>
+            <input id="hod-code-input" name="hod_code" type="text" autocomplete="off" placeholder="Enter HOD department secret code" class="w-full min-h-[44px] px-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-mono text-mono-md placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+          <p class="font-body text-body-sm text-light-on-surface-variant flex items-start gap-1.5">
+            <span class="material-symbols-outlined text-[16px] text-light-primary shrink-0 mt-0.5" aria-hidden="true">admin_panel_settings</span>
+            <span>Apne selected department ka secret HOD code daalein. Verify hone ke baad Admin account activate ho jayega.</span>
+          </p>
+        </div>
+
+
           <!-- Placement Cell Code (Register + Placement only) -->
           <div id="placement-code-box" hidden class="flex flex-col gap-gutter-xs p-gutter-md rounded bg-light-gold-container/30 border border-light-gold/40">
             <label class="flex flex-col gap-gutter-xs">
@@ -339,7 +367,11 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             </p>
           </div>
 
-          <!-- Email (Required for Supabase Auth in Login & Register) -->
+
+
+
+                  <!-- Email (Register only; needed for verification & password reset) -->
+        <div id="email-field" hidden class="flex flex-col gap-gutter-xs">
           <label class="flex flex-col gap-gutter-xs">
             <span class="font-body text-label-lg text-light-on-surface">Email Address</span>
             <div class="relative flex items-center">
@@ -347,15 +379,18 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               <input id="email-input" name="email" type="email" autocomplete="email" placeholder="name@example.com" class="w-full min-h-[44px] pl-10 pr-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-body-md placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
             </div>
           </label>
+          <span class="font-body text-body-sm text-light-on-surface-variant">Password reset link aur verification ke liye. Login aap apni ID se hi karenge.</span>
+        </div>
 
-          <!-- Enrollment / Faculty / Officer ID (Register only) -->
-          <label id="user-id-field" hidden class="flex flex-col gap-gutter-xs">
-            <span id="id-label-text" class="font-body text-label-lg text-light-on-surface">Enrollment Number</span>
-            <div class="relative flex items-center">
-              <span aria-hidden="true" class="material-symbols-outlined text-[20px] text-light-on-surface-variant absolute left-3 pointer-events-none">badge</span>
-              <input id="user-id-input" name="user_id" type="text" autocomplete="username" placeholder="e.g. 0133CS231045" class="w-full min-h-[44px] pl-10 pr-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-mono text-mono-md placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
-            </div>
-          </label>
+        <!-- Enrollment / Teacher / HOD / Placement ID (Login & Register BOTH) -->
+        <label id="user-id-field" class="flex flex-col gap-gutter-xs">
+          <span id="id-label-text" class="font-body text-label-lg text-light-on-surface">Enrollment Number</span>
+          <div class="relative flex items-center">
+            <span aria-hidden="true" class="material-symbols-outlined text-[20px] text-light-on-surface-variant absolute left-3 pointer-events-none">badge</span>
+            <input id="user-id-input" name="user_id" type="text" autocomplete="username" placeholder="e.g. 0133CS231045" class="w-full min-h-[44px] pl-10 pr-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-mono text-mono-md placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </div>
+        </label>
+
 
           <!-- Password -->
           <label class="flex flex-col gap-gutter-xs">
@@ -388,11 +423,16 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <button type="button" id="send-reset-btn" onclick="sendResetLink()" class="min-h-10 px-gutter-md rounded bg-light-primary text-light-on-primary font-body text-label-sm hover:bg-light-primary-container transition-colors duration-state-change">
               Send Reset Link
             </button>
-            <p id="fp-status" hidden class="font-body text-body-sm" role="status" aria-live="polite"></p>
+                        <p id="fp-status" hidden class="font-body text-body-sm" role="status" aria-live="polite"></p>
           </div>
-        </div>
+        
 
         <!-- Primary CTA -->
+        
+
+
+
+            
         <button type="submit" id="submit-btn" class="w-full min-h-12 px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container transition-colors duration-state-change ease-state-change flex items-center justify-center gap-gutter-sm disabled:opacity-70 disabled:cursor-not-allowed">
           <span id="submit-btn-text">Sign In as Student</span>
           <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
@@ -492,9 +532,11 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       syncFormUI();
     }
 
+
+
+
     function syncFormUI() {
       const isRegister = currentMode === 'register';
-      const isHodRegister = isRegister && currentRole === 'hod';
 
       const loginBtn = document.getElementById('mode-login-btn');
       const regBtn = document.getElementById('mode-register-btn');
@@ -519,14 +561,11 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         }
       });
 
-      document.getElementById('hod-register-notice').hidden = !isHodRegister;
-      document.getElementById('form-fields-wrapper').hidden = isHodRegister;
-      document.getElementById('submit-btn').hidden = isHodRegister;
-
-      document.getElementById('register-only-fields').hidden = !isRegister || isHodRegister;
-      document.getElementById('user-id-field').hidden = !isRegister || isHodRegister;
-      document.getElementById('branch-section-group').hidden = !isRegister || currentRole === 'placement' || isHodRegister;
+      document.getElementById('register-only-fields').hidden = !isRegister;
+      document.getElementById('email-field').hidden = !isRegister;
+      document.getElementById('branch-section-group').hidden = !isRegister || currentRole === 'placement';
       document.getElementById('teacher-code-box').hidden = !(isRegister && currentRole === 'teacher');
+      document.getElementById('hod-code-box').hidden = !(isRegister && currentRole === 'hod');
       document.getElementById('placement-code-box').hidden = !(isRegister && currentRole === 'placement');
 
       document.getElementById('forgot-pw-link').hidden = isRegister;
@@ -537,19 +576,25 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       const sectionSelect = document.getElementById('section-select');
       const allOpt = document.getElementById('section-all-option');
       if (currentRole === 'student') {
+        sectionSelect.disabled = false;
         allOpt.hidden = true;
         allOpt.disabled = true;
         if (sectionSelect.value === 'ALL') sectionSelect.value = 'A';
+      } else if (currentRole === 'hod') {
+        allOpt.hidden = false;
+        allOpt.disabled = false;
+        sectionSelect.value = 'ALL';
+        sectionSelect.disabled = true;
       } else {
         allOpt.hidden = false;
         allOpt.disabled = false;
-        if (currentRole === 'hod') sectionSelect.value = 'ALL';
+        sectionSelect.disabled = false;
       }
 
       const idLabels = {
         student: 'Enrollment Number',
-        teacher: 'Teacher ID (HOD Issued)',
-        hod: 'HOD Faculty ID',
+        teacher: 'Teacher ID',
+        hod: 'HOD ID',
         placement: 'Placement Officer ID'
       };
       const idPlaceholders = {
@@ -564,6 +609,9 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
       updateButtonLabel();
     }
+
+    
+
 
     function updateButtonLabel() {
       const action = currentMode === 'login' ? 'Sign In' : 'Register';
@@ -671,7 +719,9 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       return true;
     }
 
-    async function handleAuthSubmit(e) {
+
+
+        async function handleAuthSubmit(e) {
       e.preventDefault();
       hideFeedback();
 
@@ -681,16 +731,11 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         return;
       }
 
-      if (currentMode === 'register' && currentRole === 'hod') {
-        showFeedback('HOD accounts sirf College Admin dwara banaye jaate hain.', 'warning');
-        return;
-      }
-
-      const email = document.getElementById('email-input').value.trim();
+      const loginId = document.getElementById('user-id-input').value.trim();
       const password = document.getElementById('password-input').value;
 
-      if (!isValidEmail(email)) {
-        showFeedback('Sahi email address enter karein.', 'error');
+      if (!loginId) {
+        showFeedback('Apna ' + document.getElementById('id-label-text').textContent + ' enter karein.', 'error');
         return;
       }
       if (!password || (currentMode === 'register' && password.length < 6)) {
@@ -705,22 +750,47 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
       setLoading(true);
       try {
+        // LOGIN FLOW (Role + ID + Password)
         if (currentMode === 'login') {
-          const { data, error } = await sb.auth.signInWithPassword({ email, password });
+          const { data: resolvedEmail, error: lookupErr } = await sb.rpc('get_login_email', {
+            p_role: currentRole,
+            p_login_id: loginId
+          });
+
+          if (lookupErr) {
+            showFeedback('Login verify nahi ho paaya: ' + lookupErr.message, 'error');
+            return;
+          }
+          if (!resolvedEmail) {
+            showFeedback('Is role aur ID ke liye koi account nahi mila. Role aur ID dubara check karein.', 'error');
+            return;
+          }
+
+          const { data, error } = await sb.auth.signInWithPassword({
+            email: resolvedEmail,
+            password: password
+          });
           if (error) {
-            showFeedback(error.message || 'Invalid email ya password.', 'error');
+            showFeedback(
+              error.message === 'Invalid login credentials'
+                ? 'Galat ID ya Password. Dobara check karein.'
+                : error.message,
+              'error'
+            );
             return;
           }
           await redirectByProfile(sb, data.user.id, false);
-              return;
+          return;
         }
 
-        // Register flow
+        // REGISTER FLOW
         const fullName = document.getElementById('full-name-input').value.trim();
         const phone = document.getElementById('phone-input').value.trim();
-        const userIdCode = document.getElementById('user-id-input').value.trim();
+        const email = document.getElementById('email-input').value.trim();
         const branch = currentRole === 'placement' ? null : document.getElementById('branch-select').value;
-        const section = currentRole === 'placement' ? null : document.getElementById('section-select').value;
+        const section = currentRole === 'placement'
+          ? null
+          : (currentRole === 'hod' ? 'ALL' : document.getElementById('section-select').value);
 
         if (!fullName) {
           showFeedback('Full Name enter karein.', 'error');
@@ -730,22 +800,26 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           showFeedback('Mobile / Contact Number enter karein.', 'error');
           return;
         }
-        if (!userIdCode) {
-          showFeedback('Apna ID / Enrollment Number enter karein.', 'error');
+        if (!isValidEmail(email)) {
+          showFeedback('Sahi Email Address enter karein.', 'error');
           return;
         }
 
-        // Backend code verification for Teacher / Placement
-        if (currentRole === 'teacher' || currentRole === 'placement') {
-          const codeInputId = currentRole === 'teacher' ? 'teacher-code-input' : 'placement-code-input';
-          const enteredCode = document.getElementById(codeInputId).value.trim();
+        let enteredCode = '';
+        if (currentRole === 'teacher' || currentRole === 'hod' || currentRole === 'placement') {
+          const codeMap = {
+            teacher: 'teacher-code-input',
+            hod: 'hod-code-input',
+            placement: 'placement-code-input'
+          };
+          const codeLabelMap = {
+            teacher: 'HOD-issued Teacher Branch Code enter karein.',
+            hod: 'HOD Department Secret Code enter karein.',
+            placement: 'Placement Cell Secret Code enter karein.'
+          };
+          enteredCode = document.getElementById(codeMap[currentRole]).value.trim();
           if (!enteredCode) {
-            showFeedback(
-              currentRole === 'teacher'
-                ? 'HOD-issued Teacher Branch Code enter karein.'
-                : 'Placement Cell Secret Code enter karein.',
-              'error'
-            );
+            showFeedback(codeLabelMap[currentRole], 'error');
             return;
           }
 
@@ -760,7 +834,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             return;
           }
           if (!codeValid) {
-            showFeedback('Invalid secret code. Sahi code enter karein.', 'error');
+            showFeedback('Invalid secret code. Sahi department/cell code enter karein.', 'error');
             return;
           }
         }
@@ -776,30 +850,39 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               role: currentRole,
               branch: branch,
               section: section,
-              enrollment_or_id: userIdCode
+              enrollment_or_id: loginId,
+              portal_code: enteredCode
             }
           }
         });
 
         if (signUpErr) {
-          showFeedback(signUpErr.message || 'Registration failed.', 'error');
+          const msg = signUpErr.message || 'Registration failed.';
+          showFeedback(
+            msg.includes('Database error saving new user')
+              ? 'Registration fail hua: Yeh ID pehle se registered ho sakta hai ya secret code galat hai.'
+              : msg,
+            'error'
+          );
           return;
         }
 
-        // If Email Confirmation is ON, session will be null until user clicks email link
+        if (signUpData.user && Array.isArray(signUpData.user.identities) && signUpData.user.identities.length === 0) {
+          showFeedback('Yeh email address pehle se registered hai. Login tab se apni ID aur Password daal kar login karein.', 'error');
+          return;
+        }
+
         if (!signUpData.session || !signUpData.user) {
           showFeedback(
             currentRole === 'teacher'
               ? 'Verification link email par bhej diya gaya hai. Verify karne ke baad aapka account Department HOD approval ke liye jayega.'
-              : 'Verification link aapke email par bhej diya gaya hai. Email verify karne ke baad Login karein.',
+              : 'Verification link aapke email par bhej diya gaya hai. Email verify karne ke baad apni ID se Login karein.',
             'success'
           );
           return;
         }
 
         const newUser = signUpData.user;
-        let photoUrl = null;
-
         if (selectedAvatarFile) {
           const extMap = {
             'image/jpeg': 'jpg',
@@ -819,26 +902,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
           if (!uploadErr) {
             const { data: urlData } = sb.storage.from('avatars').getPublicUrl(filePath);
-            photoUrl = urlData ? urlData.publicUrl : null;
+            if (urlData && urlData.publicUrl) {
+              await sb.from('profiles').update({ photo_url: urlData.publicUrl }).eq('id', newUser.id);
+            }
           }
-        }
-
-        const { error: profileErr } = await sb.from('profiles').upsert({
-          id: newUser.id,
-          email: email,
-          full_name: fullName,
-          phone: phone,
-          role: currentRole,
-          branch: branch,
-          section: section,
-          enrollment_or_id: userIdCode,
-          approval_status: currentRole === 'teacher' ? 'pending' : 'approved',
-          photo_url: photoUrl
-        });
-
-        if (profileErr) {
-          showFeedback('Account ban gaya par profile save nahi hua: ' + profileErr.message, 'error');
-          return;
         }
 
         if (currentRole === 'teacher') {
@@ -859,14 +926,18 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       box.hidden = !box.hidden;
       document.getElementById('fp-status').hidden = true;
       if (!box.hidden) {
-        const currentEmail = document.getElementById('email-input').value.trim();
-        if (currentEmail && !document.getElementById('fp-email').value) {
-          document.getElementById('fp-email').value = currentEmail;
-        }
         document.getElementById('fp-role').value = currentRole;
       }
     }
 
+    
+
+
+
+
+
+
+    
     async function sendResetLink() {
       const sb = getClient();
       if (!sb) {
