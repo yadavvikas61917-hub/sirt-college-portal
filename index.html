@@ -5,131 +5,41 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Login &amp; Register — SIRT Bhopal Campus Portal</title>
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+  <script id="tailwind-config">
 globalThis.tailwind = globalThis.tailwind || {};
 globalThis.tailwind.config = {
   darkMode: 'class',
   theme: {
     extend: {
       colors: {
-        'light-primary': '#690008',
-        'light-on-primary': '#FFFFFF',
-        'light-primary-container': '#8B1A1A',
-        'light-on-primary-container': '#FF9A91',
-        'light-secondary': '#805600',
-        'light-on-secondary': '#FFFFFF',
-        'light-secondary-container': '#FDC267',
-        'light-on-secondary-container': '#754E00',
-        'light-tertiary': '#003450',
-        'light-on-tertiary': '#FFFFFF',
-        'light-tertiary-container': '#004C71',
-        'light-on-tertiary-container': '#86BCE7',
-        'light-error': '#BA1A1A',
-        'light-on-error': '#FFFFFF',
-        'light-error-container': '#FFDAD6',
-        'light-on-error-container': '#93000A',
-        'light-background': '#FFF8F6',
-        'light-on-background': '#201A18',
-        'light-surface': '#FFF8F6',
-        'light-surface-dim': '#E4D7D4',
-        'light-surface-bright': '#FFF8F6',
-        'light-surface-container-lowest': '#FFFFFF',
-        'light-surface-container-low': '#FEF1ED',
-        'light-surface-container': '#F8EBE7',
-        'light-surface-container-high': '#F2E5E1',
-        'light-surface-container-highest': '#EDE0DC',
-        'light-on-surface': '#201A18',
-        'light-surface-variant': '#FDDBD7',
-        'light-on-surface-variant': '#58413F',
-        'light-outline': '#8C716E',
-        'light-outline-variant': '#E0BFBC',
-        'light-inverse-surface': '#362F2C',
-        'light-inverse-on-surface': '#FBEEEA',
-        'light-inverse-primary': '#FFB3AC',
-        'light-gold': '#765B00',
-        'light-on-gold': '#FFFFFF',
-        'light-gold-container': '#FFDF94',
-        'light-on-gold-container': '#251A00',
-        'light-success': '#0B6D36',
-        'light-on-success': '#FFFFFF',
-        'light-success-container': '#9EF6B0',
-        'light-on-success-container': '#00210B',
-        'light-warning': '#9B4500',
-        'light-on-warning': '#FFFFFF',
-        'light-warning-container': '#FFDBCA',
-        'light-on-warning-container': '#331200',
-        'dark-primary': '#FFB3AC',
-        'dark-on-primary': '#680007',
-        'dark-primary-container': '#8B1A1A',
-        'dark-on-primary-container': '#FF9A91',
-        'dark-secondary': '#F7BC62',
-        'dark-on-secondary': '#442C00',
-        'dark-secondary-container': '#875A00',
-        'dark-on-secondary-container': '#FFDBA9',
-        'dark-tertiary': '#96CCF8',
-        'dark-on-tertiary': '#00344F',
-        'dark-tertiary-container': '#004C71',
-        'dark-on-tertiary-container': '#86BCE7',
-        'dark-error': '#FFB4AB',
-        'dark-on-error': '#690005',
-        'dark-error-container': '#93000A',
-        'dark-on-error-container': '#FFDAD6',
-        'dark-background': '#181210',
-        'dark-on-background': '#EDE0DC',
-        'dark-surface': '#181210',
-        'dark-surface-dim': '#181210',
-        'dark-surface-bright': '#3F3835',
-        'dark-surface-container-lowest': '#120D0B',
-        'dark-surface-container-low': '#201A18',
-        'dark-surface-container': '#241E1C',
-        'dark-surface-container-high': '#2F2926',
-        'dark-surface-container-highest': '#3A3331',
-        'dark-on-surface': '#EDE0DC',
-        'dark-surface-variant': '#58413F',
-        'dark-on-surface-variant': '#E0BFBC',
-        'dark-outline': '#A78A87',
-        'dark-outline-variant': '#58413F',
-        'dark-inverse-surface': '#EDE0DC',
-        'dark-inverse-on-surface': '#362F2C',
-        'dark-inverse-primary': '#AC322E',
-        'dark-gold': '#EEC148',
-        'dark-on-gold': '#3E2E00',
-        'dark-gold-container': '#594400',
-        'dark-on-gold-container': '#FFDF94',
-        'dark-success': '#82D996',
-        'dark-on-success': '#003918',
-        'dark-success-container': '#005226',
-        'dark-on-success-container': '#9EF6B0',
-        'dark-warning': '#FFB68E',
-        'dark-on-warning': '#532200',
-        'dark-warning-container': '#763300',
-        'dark-on-warning-container': '#FFDBCA',
+        'light-primary': '#690008', 'light-on-primary': '#FFFFFF', 'light-primary-container': '#8B1A1A', 'light-on-primary-container': '#FF9A91',
+        'light-secondary': '#805600', 'light-on-secondary': '#FFFFFF', 'light-secondary-container': '#FDC267', 'light-on-secondary-container': '#754E00',
+        'light-tertiary': '#003450', 'light-on-tertiary': '#FFFFFF', 'light-tertiary-container': '#004C71', 'light-on-tertiary-container': '#86BCE7',
+        'light-error': '#BA1A1A', 'light-on-error': '#FFFFFF', 'light-error-container': '#FFDAD6', 'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F6', 'light-on-background': '#201A18', 'light-surface': '#FFF8F6', 'light-surface-dim': '#E4D7D4', 'light-surface-bright': '#FFF8F6',
+        'light-surface-container-lowest': '#FFFFFF', 'light-surface-container-low': '#FEF1ED', 'light-surface-container': '#F8EBE7',
+        'light-surface-container-high': '#F2E5E1', 'light-surface-container-highest': '#EDE0DC',
+        'light-on-surface': '#201A18', 'light-surface-variant': '#FDDBD7', 'light-on-surface-variant': '#58413F',
+        'light-outline': '#8C716E', 'light-outline-variant': '#E0BFBC', 'light-inverse-surface': '#362F2C', 'light-inverse-on-surface': '#FBEEEA', 'light-inverse-primary': '#FFB3AC',
+        'light-gold': '#765B00', 'light-on-gold': '#FFFFFF', 'light-gold-container': '#FFDF94', 'light-on-gold-container': '#251A00',
+        'light-success': '#0B6D36', 'light-on-success': '#FFFFFF', 'light-success-container': '#9EF6B0', 'light-on-success-container': '#00210B',
+        'light-warning': '#9B4500', 'light-on-warning': '#FFFFFF', 'light-warning-container': '#FFDBCA', 'light-on-warning-container': '#331200',
+        'dark-primary': '#FFB3AC', 'dark-on-primary': '#680007', 'dark-primary-container': '#8B1A1A', 'dark-on-primary-container': '#FF9A91',
+        'dark-secondary': '#F7BC62', 'dark-on-secondary': '#442C00', 'dark-secondary-container': '#875A00', 'dark-on-secondary-container': '#FFDBA9',
+        'dark-tertiary': '#96CCF8', 'dark-on-tertiary': '#00344F', 'dark-tertiary-container': '#004C71', 'dark-on-tertiary-container': '#86BCE7',
+        'dark-error': '#FFB4AB', 'dark-on-error': '#690005', 'dark-error-container': '#93000A', 'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#181210', 'dark-on-background': '#EDE0DC', 'dark-surface': '#181210', 'dark-surface-dim': '#181210', 'dark-surface-bright': '#3F3835',
+        'dark-surface-container-lowest': '#120D0B', 'dark-surface-container-low': '#201A18', 'dark-surface-container': '#241E1C',
+        'dark-surface-container-high': '#2F2926', 'dark-surface-container-highest': '#3A3331',
+        'dark-on-surface': '#EDE0DC', 'dark-surface-variant': '#58413F', 'dark-on-surface-variant': '#E0BFBC',
+        'dark-outline': '#A78A87', 'dark-outline-variant': '#58413F', 'dark-inverse-surface': '#EDE0DC', 'dark-inverse-on-surface': '#362F2C', 'dark-inverse-primary': '#AC322E',
+        'dark-gold': '#EEC148', 'dark-on-gold': '#3E2E00', 'dark-gold-container': '#594400', 'dark-on-gold-container': '#FFDF94',
+        'dark-success': '#82D996', 'dark-on-success': '#003918', 'dark-success-container': '#005226', 'dark-on-success-container': '#9EF6B0',
+        'dark-warning': '#FFB68E', 'dark-on-warning': '#532200', 'dark-warning-container': '#763300', 'dark-on-warning-container': '#FFDBCA',
       },
-      borderRadius: {
-        'sm': '8px',
-        'DEFAULT': '12px',
-        'md': '12px',
-        'lg': '16px',
-        'xl': '20px',
-        'full': '9999px',
-      },
-      spacing: {
-        'gutter-xs': '4px',
-        'gutter-sm': '8px',
-        'gutter-md': '12px',
-        'gutter-lg': '16px',
-        'gutter-xl': '24px',
-        'section': '24px',
-        'page-margin': '16px',
-      },
-      fontFamily: {
-        'display': ['"Wix Madefor Display"', 'sans-serif'],
-        'headline': ['"Wix Madefor Display"', 'sans-serif'],
-        'title': ['"Wix Madefor Display"', 'sans-serif'],
-        'body': ['"Instrument Sans"', 'sans-serif'],
-        'label': ['"Instrument Sans"', 'sans-serif'],
-        'mono': ['"Source Code Pro"', 'monospace'],
-      },
+      borderRadius: { 'sm': '8px', 'DEFAULT': '12px', 'md': '12px', 'lg': '16px', 'xl': '20px', 'full': '9999px' },
+      spacing: { 'gutter-xs': '4px', 'gutter-sm': '8px', 'gutter-md': '12px', 'gutter-lg': '16px', 'gutter-xl': '24px', 'section': '24px', 'page-margin': '16px' },
+      fontFamily: { 'display': ['"Wix Madefor Display"', 'sans-serif'], 'headline': ['"Wix Madefor Display"', 'sans-serif'], 'title': ['"Wix Madefor Display"', 'sans-serif'], 'body': ['"Instrument Sans"', 'sans-serif'], 'label': ['"Instrument Sans"', 'sans-serif'], 'mono': ['"Source Code Pro"', 'monospace'] },
       fontSize: {
         'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
         'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
@@ -143,26 +53,14 @@ globalThis.tailwind.config = {
         'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
         'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
       },
-      transitionDuration: {
-        'state-change': '120ms',
-        'surface-enter': '220ms',
-        'surface-exit': '150ms',
-      },
-      transitionDelay: {
-        'state-change': '0ms',
-        'surface-enter': '0ms',
-        'surface-exit': '0ms',
-      },
-      transitionTimingFunction: {
-        'state-change': 'ease-out',
-        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
-        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
-      },
+      transitionDuration: { 'state-change': '120ms', 'surface-enter': '220ms', 'surface-exit': '150ms' },
+      transitionDelay: { 'state-change': '0ms', 'surface-enter': '0ms', 'surface-exit': '0ms' },
+      transitionTimingFunction: { 'state-change': 'ease-out', 'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)', 'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)' },
     },
   },
 };
 if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
-</script>
+  </script>
   <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@600;700&amp;display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
@@ -229,148 +127,114 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </div>
       </div>
 
-      <!-- Password Recovery Drawer (shown automatically when opening reset link from email) -->
-      <section id="recovery-box" hidden class="p-gutter-md rounded-lg bg-light-surface-container-low border border-light-primary flex flex-col gap-gutter-sm">
-        <span class="font-title text-title-md text-light-on-surface">Set New Password</span>
-        <p class="font-body text-body-sm text-light-on-surface-variant">Apne account ke liye naya password (minimum 6 characters) set karein.</p>
-        <input id="new-password-input" name="new_password" type="password" autocomplete="new-password" placeholder="New password" class="w-full min-h-[44px] px-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-body-md placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
-        <input id="confirm-password-input" name="confirm_password" type="password" autocomplete="new-password" placeholder="Confirm new password" class="w-full min-h-[44px] px-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-body-md placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
-        <button type="button" id="update-pw-btn" onclick="handlePasswordUpdate()" class="w-full min-h-[44px] px-gutter-md rounded bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
-          Update Password
-        </button>
-        <p id="recovery-status" hidden class="font-body text-body-sm" role="status" aria-live="polite"></p>
-      </section>
-
       <!-- Auth Form -->
       <form id="auth-form" class="flex flex-col gap-gutter-md" onsubmit="handleAuthSubmit(event)" novalidate>
 
-       
-        
-        
+        <!-- Register-only Full Name, Contact & Photo -->
+        <div id="register-only-fields" hidden class="flex flex-col gap-gutter-md">
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-body text-label-lg text-light-on-surface">Full Name <span class="text-light-error">*</span></span>
+            <input id="full-name-input" name="full_name" type="text" autocomplete="name" placeholder="e.g. Aarav Patel" class="w-full min-h-[44px] px-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-body-md placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
 
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-body text-label-lg text-light-on-surface">Mobile / Contact Number <span class="text-light-error">*</span></span>
+            <input id="phone-input" name="phone" type="tel" autocomplete="tel" placeholder="e.g. 9893211408" class="w-full min-h-[44px] px-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-mono text-mono-md placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
 
-          
-
-
-
-          
-
-          <!-- Register-only Full Name, Contact & Photo -->
-          <div id="register-only-fields" hidden class="flex flex-col gap-gutter-md">
-            <label class="flex flex-col gap-gutter-xs">
-              <span class="font-body text-label-lg text-light-on-surface">Full Name</span>
-              <input id="full-name-input" name="full_name" type="text" autocomplete="name" placeholder="e.g. Aarav Patel" class="w-full min-h-[44px] px-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-body-md placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
-            </label>
-
-            <label class="flex flex-col gap-gutter-xs">
-              <span class="font-body text-label-lg text-light-on-surface">Mobile / Contact Number</span>
-              <input id="phone-input" name="phone" type="tel" autocomplete="tel" placeholder="+91 98XXXXXXXX" class="w-full min-h-[44px] px-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-mono text-mono-md placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
-            </label>
-
-            <div class="flex items-center justify-between gap-gutter-sm p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant">
-              <div class="flex items-center gap-gutter-sm min-w-0">
-                <div id="reg-photo-preview" class="w-10 h-10 shrink-0 rounded-full bg-light-surface-container-high flex items-center justify-center text-light-primary overflow-hidden">
-                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">add_a_photo</span>
-                </div>
-                <div class="flex flex-col min-w-0">
-                  <span class="font-body text-label-lg text-light-on-surface">Profile Photo</span>
-                  <span id="reg-photo-status" class="font-body text-body-sm text-light-on-surface-variant truncate">Optional · Max 2 MB</span>
-                </div>
+          <div class="flex items-center justify-between gap-gutter-sm p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant">
+            <div class="flex items-center gap-gutter-sm min-w-0">
+              <div id="reg-photo-preview" class="w-10 h-10 shrink-0 rounded-full bg-light-surface-container-high flex items-center justify-center text-light-primary overflow-hidden">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">add_a_photo</span>
               </div>
-              <label class="cursor-pointer shrink-0 px-gutter-md py-gutter-xs rounded bg-light-surface-container-lowest border border-light-outline-variant font-body text-label-sm text-light-primary">
-                <span>Upload</span>
-                <input id="reg-photo-input" name="avatar" type="file" accept="image/*" class="hidden" onchange="previewRegPhoto(this)">
-              </label>
+              <div class="flex flex-col min-w-0">
+                <span class="font-body text-label-lg text-light-on-surface">Profile Photo</span>
+                <span id="reg-photo-status" class="font-body text-body-sm text-light-on-surface-variant truncate">Optional · Max 2 MB</span>
+              </div>
             </div>
-          </div>
-
-          <!-- Branch & Section (Register only; hidden for Placement Dept and HOD) -->
-          <div id="branch-section-group" hidden class="flex flex-col gap-gutter-md">
-            <label class="flex flex-col gap-gutter-xs">
-              <span class="font-body text-label-lg text-light-on-surface">Department / Branch</span>
-              <select id="branch-select" name="branch" class="w-full min-h-[44px] px-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
-                <option value="CSE">CSE – Computer Science Engineering</option>
-                <option value="CSIT">CSIT – Computer Science &amp; Information Technology</option>
-                <option value="AIML">AIML – Artificial Intelligence &amp; Machine Learning</option>
-                <option value="AIDS">AIDS – Artificial Intelligence &amp; Data Science</option>
-                <option value="CSBS">CSBS – Computer Science &amp; Business Systems</option>
-                <option value="CYBER">Cyber Security</option>
-                <option value="ECE">EC / ECE – Electronics &amp; Communication Engg.</option>
-                <option value="ME">ME – Mechanical Engineering</option>
-                <option value="CE">CE – Civil Engineering</option>
-                <option value="EX">EX – Electrical &amp; Electronics Engineering</option>
-              </select>
-            </label>
-
-            <label class="flex flex-col gap-gutter-xs">
-              <span class="font-body text-label-lg text-light-on-surface">Section</span>
-              
-              
-              <select id="section-select" name="section" class="w-full min-h-[44px] px-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary disabled:opacity-60 disabled:bg-light-surface-container-high">
-                
-
-                
-                <option value="A">Section A</option>
-                <option value="B" selected>Section B</option>
-                <option value="C">Section C</option>
-                <option value="D">Section D</option>
-                <option value="E">Section E</option>
-                <option value="F">Section F</option>
-                <option id="section-all-option" value="ALL">All Sections (HOD / Dept Faculty)</option>
-              </select>
+            <label class="cursor-pointer shrink-0 px-gutter-md py-gutter-xs rounded bg-light-surface-container-lowest border border-light-outline-variant font-body text-label-sm text-light-primary">
+              <span>Upload</span>
+              <input id="reg-photo-input" name="avatar" type="file" accept="image/*" class="hidden" onchange="previewRegPhoto(this)">
             </label>
           </div>
+        </div>
 
-          <!-- Teacher Branch Code (Register + Teacher only) -->
-          <div id="teacher-code-box" hidden class="flex flex-col gap-gutter-xs p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant">
-            <label class="flex flex-col gap-gutter-xs">
-                          <span class="font-body text-label-lg text-light-on-surface">Teacher Branch Code (HOD Issued)</span>
-              <input id="teacher-code-input" name="teacher_code" type="text" autocomplete="off" placeholder="Enter HOD-issued branch code" class="w-full min-h-[44px] px-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-mono text-mono-md placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
-            </label>
-            <p class="font-body text-body-sm text-light-on-surface-variant flex items-start gap-1.5">
-              <span class="material-symbols-outlined text-[16px] text-light-primary shrink-0 mt-0.5" aria-hidden="true">verified_user</span>
-              <span>New teacher accounts require Department HOD approval ("Allow") before activation.</span>
-            </p>
-          </div>
+        <!-- Branch & Section (Register only; hidden for Placement Dept) -->
+        <div id="branch-section-group" hidden class="flex flex-col gap-gutter-md">
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-body text-label-lg text-light-on-surface">Department / Branch</span>
+            <select id="branch-select" name="branch" class="w-full min-h-[44px] px-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <option value="CSE">CSE – Computer Science Engineering</option>
+              <option value="CSIT">CSIT – Computer Science &amp; Information Technology</option>
+              <option value="AIML">AIML – Artificial Intelligence &amp; Machine Learning</option>
+              <option value="AIDS">AIDS – Artificial Intelligence &amp; Data Science</option>
+              <option value="CSBS">CSBS – Computer Science &amp; Business Systems</option>
+              <option value="CYBER">Cyber Security</option>
+              <option value="ECE">EC / ECE – Electronics &amp; Communication Engg.</option>
+              <option value="ME">ME – Mechanical Engineering</option>
+              <option value="CE">CE – Civil Engineering</option>
+              <option value="EX">EX – Electrical &amp; Electronics Engineering</option>
+            </select>
+          </label>
 
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-body text-label-lg text-light-on-surface">Section</span>
+            <select id="section-select" name="section" class="w-full min-h-[44px] px-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary disabled:opacity-60 disabled:bg-light-surface-container-high">
+              <option value="A">Section A</option>
+              <option value="B" selected>Section B</option>
+              <option value="C">Section C</option>
+              <option value="D">Section D</option>
+              <option value="E">Section E</option>
+              <option value="F">Section F</option>
+              <option id="section-all-option" value="ALL">All Sections (HOD / Dept Faculty)</option>
+            </select>
+          </label>
+        </div>
 
-                  <!-- HOD Department Secret Code (Register + HOD only) -->
+        <!-- Teacher Branch Code (Register + Teacher only) -->
+        <div id="teacher-code-box" hidden class="flex flex-col gap-gutter-xs p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant">
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-body text-label-lg text-light-on-surface">Teacher Branch Code (HOD Issued) <span class="text-light-error">*</span></span>
+            <input id="teacher-code-input" name="teacher_code" type="text" autocomplete="off" placeholder="Enter HOD-issued branch code" class="w-full min-h-[44px] px-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-mono text-mono-md placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+          <p class="font-body text-body-sm text-light-on-surface-variant flex items-start gap-1.5">
+            <span class="material-symbols-outlined text-[16px] text-light-primary shrink-0 mt-0.5" aria-hidden="true">verified_user</span>
+            <span>Sahi secret code dalne ke baad Department HOD approval ("Allow") milte hi account activate hoga.</span>
+          </p>
+        </div>
+
+        <!-- HOD Department Secret Code (Register + HOD only) -->
         <div id="hod-code-box" hidden class="flex flex-col gap-gutter-xs p-gutter-md rounded bg-light-surface-container-low border border-light-primary/40">
           <label class="flex flex-col gap-gutter-xs">
-            <span class="font-body text-label-lg text-light-on-surface">HOD Department Secret Code</span>
+            <span class="font-body text-label-lg text-light-on-surface">HOD Department Secret Code <span class="text-light-error">*</span></span>
             <input id="hod-code-input" name="hod_code" type="text" autocomplete="off" placeholder="Enter HOD department secret code" class="w-full min-h-[44px] px-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-mono text-mono-md placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
           </label>
           <p class="font-body text-body-sm text-light-on-surface-variant flex items-start gap-1.5">
             <span class="material-symbols-outlined text-[16px] text-light-primary shrink-0 mt-0.5" aria-hidden="true">admin_panel_settings</span>
-            <span>Apne selected department ka secret HOD code daalein. Verify hone ke baad Admin account activate ho jayega.</span>
+            <span>Apne selected department ka secret HOD code daalein. Verify hone ke baad hi Admin account banega.</span>
           </p>
         </div>
 
+        <!-- Placement Cell Code (Register + Placement only) -->
+        <div id="placement-code-box" hidden class="flex flex-col gap-gutter-xs p-gutter-md rounded bg-light-gold-container/30 border border-light-gold/40">
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-body text-label-lg text-light-on-surface">Placement Cell Secret Code <span class="text-light-error">*</span></span>
+            <input id="placement-code-input" name="placement_code" type="text" autocomplete="off" placeholder="Enter Placement Cell Code" class="w-full min-h-[44px] px-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-mono text-mono-md placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+          <p class="font-body text-body-sm text-light-on-surface-variant">
+            Sahi T&amp;P officer secret code dalne par hi Placement account banega.
+          </p>
+        </div>
 
-          <!-- Placement Cell Code (Register + Placement only) -->
-          <div id="placement-code-box" hidden class="flex flex-col gap-gutter-xs p-gutter-md rounded bg-light-gold-container/30 border border-light-gold/40">
-            <label class="flex flex-col gap-gutter-xs">
-              <span class="font-body text-label-lg text-light-on-surface">Placement Cell Secret Code</span>
-              <input id="placement-code-input" name="placement_code" type="text" autocomplete="off" placeholder="Enter Placement Cell Code" class="w-full min-h-[44px] px-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-mono text-mono-md placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
-            </label>
-            <p class="font-body text-body-sm text-light-on-surface-variant">
-              Separate T&amp;P officer code required to view shortlisted resumes and message students.
-            </p>
-          </div>
-
-
-
-
-                  <!-- Email (Register only; needed for verification & password reset) -->
+        <!-- Email (Register only; OPTIONAL) -->
         <div id="email-field" hidden class="flex flex-col gap-gutter-xs">
           <label class="flex flex-col gap-gutter-xs">
-            <span class="font-body text-label-lg text-light-on-surface">Email Address</span>
+                  <span class="font-body text-label-lg text-light-on-surface">Email Address <span class="font-body text-body-sm text-light-on-surface-variant">(Optional)</span></span>
             <div class="relative flex items-center">
               <span aria-hidden="true" class="material-symbols-outlined text-[20px] text-light-on-surface-variant absolute left-3 pointer-events-none">mail</span>
-              <input id="email-input" name="email" type="email" autocomplete="email" placeholder="name@example.com" class="w-full min-h-[44px] pl-10 pr-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-body-md placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <input id="email-input" name="email" type="email" autocomplete="email" placeholder="Optional — name@example.com" class="w-full min-h-[44px] pl-10 pr-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-body-md placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
             </div>
           </label>
-          <span class="font-body text-body-sm text-light-on-surface-variant">Password reset link aur verification ke liye. Login aap apni ID se hi karenge.</span>
         </div>
 
         <!-- Enrollment / Teacher / HOD / Placement ID (Login & Register BOTH) -->
@@ -382,48 +246,62 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           </div>
         </label>
 
-
-          <!-- Password -->
-          <label class="flex flex-col gap-gutter-xs">
-            <div class="flex items-center justify-between">
-              <span class="font-body text-label-lg text-light-on-surface">Password</span>
-              <button type="button" id="forgot-pw-link" onclick="toggleForgotPw()" class="font-body text-label-sm text-light-primary hover:underline">Forgot Password?</button>
-            </div>
-            <div class="relative flex items-center">
-              <span aria-hidden="true" class="material-symbols-outlined text-[20px] text-light-on-surface-variant absolute left-3 pointer-events-none">lock</span>
-              <input id="password-input" name="password" type="password" autocomplete="current-password" placeholder="••••••••" class="w-full min-h-[44px] pl-10 pr-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-body-md placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
-            </div>
-          </label>
-
-          <!-- Forgot Password Drawer -->
-          <div id="forgot-pw-box" hidden class="p-gutter-md rounded-lg bg-light-surface-container-low border border-light-primary flex flex-col gap-gutter-sm">
-            <div class="flex items-center justify-between">
-              <span class="font-title text-title-md text-light-on-surface">Reset Password</span>
-              <button type="button" onclick="toggleForgotPw()" aria-label="Close reset password" class="text-light-on-surface-variant p-1">
-                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
-              </button>
-            </div>
-            <p class="font-body text-body-sm text-light-on-surface-variant">Registered email daalein — password reset link email par bheja jayega.</p>
-            <select id="fp-role" name="fp_role" class="w-full min-h-10 px-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-sm">
-              <option value="student">Student</option>
-              <option value="teacher">Teacher / Faculty</option>
-              <option value="hod">HOD (Admin)</option>
-              <option value="placement">Placement Dept</option>
-            </select>
-            <input id="fp-email" name="fp_email" type="email" autocomplete="email" placeholder="Registered Email Address" class="w-full min-h-10 px-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-sm">
-            <button type="button" id="send-reset-btn" onclick="sendResetLink()" class="min-h-10 px-gutter-md rounded bg-light-primary text-light-on-primary font-body text-label-sm hover:bg-light-primary-container transition-colors duration-state-change">
-              Send Reset Link
-            </button>
-                        <p id="fp-status" hidden class="font-body text-body-sm" role="status" aria-live="polite"></p>
+        <!-- Password -->
+        <label class="flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between">
+            <span class="font-body text-label-lg text-light-on-surface">Password</span>
+            <button type="button" id="forgot-pw-link" onclick="toggleForgotPw()" class="font-body text-label-sm text-light-primary hover:underline">Forgot Password?</button>
           </div>
-        
+          <div class="relative flex items-center">
+            <span aria-hidden="true" class="material-symbols-outlined text-[20px] text-light-on-surface-variant absolute left-3 pointer-events-none">lock</span>
+            <input id="password-input" name="password" type="password" autocomplete="current-password" placeholder="••••••••" class="w-full min-h-[44px] pl-10 pr-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-body-md placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </div>
+        </label>
+
+        <!-- Forgot Password Drawer (Direct Reset: Role + Branch + Enrollment/ID + Mobile -> New Password) -->
+        <div id="forgot-pw-box" hidden class="p-gutter-md rounded-lg bg-light-surface-container-low border border-light-primary flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between">
+            <span class="font-title text-title-md text-light-on-surface">Create New Password</span>
+            <button type="button" onclick="toggleForgotPw()" aria-label="Close reset password" class="text-light-on-surface-variant p-1">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+            </button>
+          </div>
+          <p class="font-body text-body-sm text-light-on-surface-variant">Apna Role, Branch, Enrollment Number / ID aur Registered Mobile Number daal kar seedha naya password set karein.</p>
+
+          <select id="fp-role" name="fp_role" onchange="syncForgotPwUI()" class="w-full min-h-10 px-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-sm">
+            <option value="student">Student</option>
+            <option value="teacher">Teacher / Faculty</option>
+            <option value="hod">HOD (Admin)</option>
+            <option value="placement">Placement Dept</option>
+          </select>
+
+          <div id="fp-branch-wrap" class="flex flex-col gap-gutter-xs">
+            <select id="fp-branch" name="fp_branch" class="w-full min-h-10 px-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-sm">
+              <option value="CSE">CSE – Computer Science Engineering</option>
+              <option value="CSIT">CSIT – Computer Science &amp; Information Technology</option>
+              <option value="AIML">AIML – Artificial Intelligence &amp; Machine Learning</option>
+              <option value="AIDS">AIDS – Artificial Intelligence &amp; Data Science</option>
+              <option value="CSBS">CSBS – Computer Science &amp; Business Systems</option>
+              <option value="CYBER">Cyber Security</option>
+              <option value="ECE">EC / ECE – Electronics &amp; Communication Engg.</option>
+              <option value="ME">ME – Mechanical Engineering</option>
+              <option value="CE">CE – Civil Engineering</option>
+              <option value="EX">EX – Electrical &amp; Electronics Engineering</option>
+            </select>
+          </div>
+
+          <input id="fp-login-id" name="fp_login_id" type="text" autocomplete="off" placeholder="Enrollment Number (e.g. 0133CS231045)" class="w-full min-h-10 px-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant font-mono text-body-sm">
+          <input id="fp-phone" name="fp_phone" type="tel" autocomplete="off" placeholder="Registered Mobile Number (10 digits)" class="w-full min-h-10 px-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant font-mono text-body-sm">
+          <input id="fp-new-password" name="fp_new_password" type="password" autocomplete="new-password" placeholder="New Password (min 6 chars)" class="w-full min-h-10 px-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-sm">
+          <input id="fp-confirm-password" name="fp_confirm_password" type="password" autocomplete="new-password" placeholder="Confirm New Password" class="w-full min-h-10 px-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-sm">
+
+          <button type="button" id="reset-pw-btn" onclick="handleDirectPasswordReset()" class="min-h-10 px-gutter-md rounded bg-light-primary text-light-on-primary font-body text-label-sm hover:bg-light-primary-container transition-colors duration-state-change disabled:opacity-60">
+            Save New Password
+          </button>
+          <p id="fp-status" hidden class="font-body text-body-sm" role="status" aria-live="polite"></p>
+        </div>
 
         <!-- Primary CTA -->
-        
-
-
-
-            
         <button type="submit" id="submit-btn" class="w-full min-h-12 px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container transition-colors duration-state-change ease-state-change flex items-center justify-center gap-gutter-sm disabled:opacity-70 disabled:cursor-not-allowed">
           <span id="submit-btn-text">Sign In as Student</span>
           <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
@@ -457,12 +335,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     };
 
     const MAX_AVATAR_BYTES = 2 * 1024 * 1024; // 2 MB
-    const PAGE_URL = window.location.origin + window.location.pathname;
 
     let currentMode = 'login';
     let currentRole = 'student';
     let selectedAvatarFile = null;
-    let isRecoveryFlow = window.location.hash.includes('type=recovery');
 
     function getClient() {
       return window.supabaseClient || null;
@@ -522,9 +398,6 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       hideFeedback();
       syncFormUI();
     }
-
-
-
 
     function syncFormUI() {
       const isRegister = currentMode === 'register';
@@ -601,9 +474,6 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       updateButtonLabel();
     }
 
-    
-
-
     function updateButtonLabel() {
       const action = currentMode === 'login' ? 'Sign In' : 'Register';
       const labels = {
@@ -665,9 +535,13 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
     }
 
-    function openRecoveryBox() {
-      document.getElementById('recovery-box').hidden = false;
-      document.getElementById('forgot-pw-box').hidden = true;
+    function cleanDigits(val) {
+      return String(val || '').replace(/\D/g, '');
+    }
+
+    function buildAuthEmail(role, loginId) {
+      const cleanId = String(loginId || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+      return role + '.' + (cleanId || Date.now()) + '@sirtportal.in';
     }
 
     async function redirectByProfile(sb, userId, isAutoCheck = false) {
@@ -679,7 +553,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
       if (error || !profile) {
         if (!isAutoCheck) {
-          showFeedback('Aapka account profile database mein nahi mila. Supabase Step 3 SQL setup ya College Admin se verify karein.', 'error');
+          showFeedback('Aapka account profile database mein nahi mila. Admin se contact karein.', 'error');
         }
         return false;
       }
@@ -710,9 +584,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       return true;
     }
 
-
-
-        async function handleAuthSubmit(e) {
+    async function handleAuthSubmit(e) {
       e.preventDefault();
       hideFeedback();
 
@@ -741,7 +613,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
       setLoading(true);
       try {
-        // LOGIN FLOW (Role + ID + Password)
+        // LOGIN FLOW (Role + Enrollment/ID + Password)
         if (currentMode === 'login') {
           const { data: resolvedEmail, error: lookupErr } = await sb.rpc('get_login_email', {
             p_role: currentRole,
@@ -753,7 +625,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             return;
           }
           if (!resolvedEmail) {
-            showFeedback('Is role aur ID ke liye koi account nahi mila. Role aur ID dubara check karein.', 'error');
+                        showFeedback('Is role aur ID ke liye koi account nahi mila. Role aur ID dubara check karein.', 'error');
             return;
           }
 
@@ -774,28 +646,39 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           return;
         }
 
-        // REGISTER FLOW
+        // REGISTER FLOW (Name, Mobile, Enrollment/ID, Password required; Email OPTIONAL)
         const fullName = document.getElementById('full-name-input').value.trim();
         const phone = document.getElementById('phone-input').value.trim();
-        const email = document.getElementById('email-input').value.trim();
+        const optionalEmail = document.getElementById('email-input').value.trim();
         const branch = currentRole === 'placement' ? null : document.getElementById('branch-select').value;
         const section = currentRole === 'placement'
-          ? null
+          ? 'ALL'
           : (currentRole === 'hod' ? 'ALL' : document.getElementById('section-select').value);
 
         if (!fullName) {
           showFeedback('Full Name enter karein.', 'error');
           return;
         }
-        if (!phone) {
-          showFeedback('Mobile / Contact Number enter karein.', 'error');
+        if (cleanDigits(phone).length < 10) {
+          showFeedback('Sahi 10-digit Mobile Number enter karein.', 'error');
           return;
         }
-        if (!isValidEmail(email)) {
-          showFeedback('Sahi Email Address enter karein.', 'error');
+        if (optionalEmail && !isValidEmail(optionalEmail)) {
+          showFeedback('Agar email daal rahe hain toh sahi Email Address enter karein, warna khali chhod dein.', 'error');
           return;
         }
 
+        // Duplicate ID check before creating account
+        const { data: existingEmail } = await sb.rpc('get_login_email', {
+          p_role: currentRole,
+          p_login_id: loginId
+        });
+        if (existingEmail) {
+          showFeedback('Yeh ID pehle se registered hai. Login tab par ja kar login karein.', 'error');
+          return;
+        }
+
+        // Secret Key Verification (Teacher / HOD / Placement)
         let enteredCode = '';
         if (currentRole === 'teacher' || currentRole === 'hod' || currentRole === 'placement') {
           const codeMap = {
@@ -821,23 +704,24 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           });
 
           if (codeErr) {
-            showFeedback('Code verify nahi ho paaya: ' + codeErr.message, 'error');
+            showFeedback('Secret key verify nahi ho paayi: ' + codeErr.message, 'error');
             return;
           }
           if (!codeValid) {
-            showFeedback('Invalid secret code. Sahi department/cell code enter karein.', 'error');
+            showFeedback('Galat secret key. Sahi secret key enter karein tabhi account banega.', 'error');
             return;
           }
         }
 
+        const authEmail = buildAuthEmail(currentRole, loginId);
         const { data: signUpData, error: signUpErr } = await sb.auth.signUp({
-          email,
-          password,
+          email: authEmail,
+          password: password,
           options: {
-            emailRedirectTo: PAGE_URL,
             data: {
               full_name: fullName,
               phone: phone,
+              contact_email: optionalEmail || null,
               role: currentRole,
               branch: branch,
               section: section,
@@ -851,7 +735,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           const msg = signUpErr.message || 'Registration failed.';
           showFeedback(
             msg.includes('Database error saving new user')
-              ? 'Registration fail hua: Yeh ID pehle se registered ho sakta hai ya secret code galat hai.'
+              ? 'Registration fail hua: Yeh ID pehle se registered ho sakti hai ya secret key galat hai.'
               : msg,
             'error'
           );
@@ -859,20 +743,16 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         }
 
         if (signUpData.user && Array.isArray(signUpData.user.identities) && signUpData.user.identities.length === 0) {
-          showFeedback('Yeh email address pehle se registered hai. Login tab se apni ID aur Password daal kar login karein.', 'error');
+          showFeedback('Yeh ID pehle se registered hai. Login tab se apni ID aur Password daal kar login karein.', 'error');
           return;
         }
 
         if (!signUpData.session || !signUpData.user) {
-          showFeedback(
-            currentRole === 'teacher'
-              ? 'Verification link email par bhej diya gaya hai. Verify karne ke baad aapka account Department HOD approval ke liye jayega.'
-              : 'Verification link aapke email par bhej diya gaya hai. Email verify karne ke baad apni ID se Login karein.',
-            'success'
-          );
+          showFeedback('Account ban gaya hai, par Supabase Dashboard mein Authentication -> Providers -> Email -> "Confirm email" ko OFF karein taaki direct login ho sake.', 'warning');
           return;
         }
 
+        // Upload optional profile photo if selected
         const newUser = signUpData.user;
         if (selectedAvatarFile) {
           const extMap = {
@@ -899,14 +779,21 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           }
         }
 
-        if (currentRole === 'teacher') {
-          await sb.auth.signOut();
-          showFeedback('Registration request Department HOD approval ("Allow") ke liye bhej di gayi hai. Approve hone ke baad Login karein.', 'warning');
-          return;
-        }
+        // Sign out after registration so user can cleanly login with Enrollment/ID & Password
+        await sb.auth.signOut();
+        selectedAvatarFile = null;
+        resetAvatarPreview();
+        document.getElementById('password-input').value = '';
 
-        showFeedback('Account ban gaya! Opening your ' + currentRole + ' portal...', 'success');
-        setTimeout(() => { window.location.href = ROUTES[currentRole]; }, 500);
+        currentMode = 'login';
+        syncFormUI();
+        document.getElementById('user-id-input').value = loginId;
+
+        if (currentRole === 'teacher') {
+          showFeedback('Account ban gaya! Request Department HOD approval ("Allow") ke liye bhej di gayi hai. Approve hone ke baad apni Teacher ID aur Password se Login karein.', 'warning');
+        } else {
+          showFeedback('Account successfully ban gaya! Ab apna ' + document.getElementById('id-label-text').textContent + ' aur Password daal kar Login karein.', 'success');
+        }
       } finally {
         setLoading(false);
       }
@@ -918,79 +805,88 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       document.getElementById('fp-status').hidden = true;
       if (!box.hidden) {
         document.getElementById('fp-role').value = currentRole;
+        syncForgotPwUI();
       }
     }
 
-    
+    function syncForgotPwUI() {
+      const fpRole = document.getElementById('fp-role').value;
+      document.getElementById('fp-branch-wrap').hidden = (fpRole === 'placement');
+      const placeholders = {
+        student: 'Enrollment Number (e.g. 0133CS231045)',
+        teacher: 'Teacher ID (e.g. TCH-CSE-101)',
+        hod: 'HOD ID (e.g. HOD-CSE-01)',
+        placement: 'Placement Officer ID (e.g. TNP-OFF-01)'
+      };
+      document.getElementById('fp-login-id').placeholder = placeholders[fpRole] || 'Enrollment Number / ID';
+    }
 
-
-
-
-
-
-    
-    async function sendResetLink() {
+    async function handleDirectPasswordReset() {
       const sb = getClient();
       if (!sb) {
         setInlineStatus('fp-status', 'Supabase connect nahi ho paaya.', 'error');
         return;
       }
 
-      const email = document.getElementById('fp-email').value.trim();
-      if (!isValidEmail(email)) {
-        setInlineStatus('fp-status', 'Sahi registered email address enter karein.', 'error');
+      const fpRole = document.getElementById('fp-role').value;
+      const fpBranch = fpRole === 'placement' ? null : document.getElementById('fp-branch').value;
+      const fpLoginId = document.getElementById('fp-login-id').value.trim();
+      const fpPhone = document.getElementById('fp-phone').value.trim();
+      const newPw = document.getElementById('fp-new-password').value;
+      const confirmPw = document.getElementById('fp-confirm-password').value;
+
+      if (!fpLoginId) {
+        setInlineStatus('fp-status', 'Apna Enrollment Number / ID enter karein.', 'error');
         return;
       }
-
-      const btn = document.getElementById('send-reset-btn');
-      btn.disabled = true;
-      try {
-        const { error } = await sb.auth.resetPasswordForEmail(email, { redirectTo: PAGE_URL });
-        if (error) {
-          setInlineStatus('fp-status', error.message, 'error');
-          return;
-        }
-        setInlineStatus('fp-status', 'Password reset link aapke email par bhej diya gaya hai!', 'success');
-      } finally {
-        btn.disabled = false;
-      }
-    }
-
-    async function handlePasswordUpdate() {
-      const sb = getClient();
-      if (!sb) {
-        setInlineStatus('recovery-status', 'Supabase connect nahi ho paaya.', 'error');
+      if (cleanDigits(fpPhone).length < 10) {
+        setInlineStatus('fp-status', 'Apna 10-digit registered Mobile Number enter karein.', 'error');
         return;
       }
-
-      const newPw = document.getElementById('new-password-input').value;
-      const confirmPw = document.getElementById('confirm-password-input').value;
-
       if (newPw.length < 6) {
-        setInlineStatus('recovery-status', 'Password kam se kam 6 characters ka hona chahiye.', 'error');
+        setInlineStatus('fp-status', 'Naya password kam se kam 6 characters ka hona chahiye.', 'error');
         return;
       }
       if (newPw !== confirmPw) {
-        setInlineStatus('recovery-status', 'Dono passwords match nahi kar rahe.', 'error');
+        setInlineStatus('fp-status', 'Dono passwords match nahi kar rahe.', 'error');
         return;
       }
 
-      const btn = document.getElementById('update-pw-btn');
+      const btn = document.getElementById('reset-pw-btn');
       btn.disabled = true;
       try {
-        const { error } = await sb.auth.updateUser({ password: newPw });
+        const { data, error } = await sb.rpc('reset_password_by_id', {
+          p_role: fpRole,
+          p_branch: fpBranch,
+          p_login_id: fpLoginId,
+          p_phone: fpPhone,
+          p_new_password: newPw
+        });
+
         if (error) {
-          setInlineStatus('recovery-status', error.message, 'error');
+          setInlineStatus('fp-status', 'Password reset failed: ' + error.message, 'error');
           return;
         }
-        setInlineStatus('recovery-status', 'Password update ho gaya! Ab aap naye password se login kar sakte hain.', 'success');
-        document.getElementById('new-password-input').value = '';
-        document.getElementById('confirm-password-input').value = '';
-        isRecoveryFlow = false;
-        window.history.replaceState(null, '', window.location.pathname);
+
+        if (!data || !data.ok) {
+          setInlineStatus('fp-status', (data && data.message) || 'Details match nahi hui.', 'error');
+          return;
+        }
+
+        setInlineStatus('fp-status', data.message, 'success');
+        document.getElementById('fp-new-password').value = '';
+        document.getElementById('fp-confirm-password').value = '';
+
+        currentRole = fpRole;
+        currentMode = 'login';
+        syncFormUI();
+        document.getElementById('user-id-input').value = fpLoginId;
+        document.getElementById('password-input').value = '';
+
         setTimeout(() => {
-          document.getElementById('recovery-box').hidden = true;
-        }, 1800);
+          document.getElementById('forgot-pw-box').hidden = true;
+          showFeedback('Naya password save ho gaya! Ab Login karein.', 'success');
+        }, 1200);
       } finally {
         btn.disabled = false;
       }
@@ -998,21 +894,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
     document.addEventListener('DOMContentLoaded', async () => {
       syncFormUI();
-      if (isRecoveryFlow) {
-        openRecoveryBox();
-      }
+      syncForgotPwUI();
 
       const sb = getClient();
       if (!sb) return;
-
-      sb.auth.onAuthStateChange((event) => {
-        if (event === 'PASSWORD_RECOVERY') {
-          isRecoveryFlow = true;
-          openRecoveryBox();
-        }
-      });
-
-      if (isRecoveryFlow) return;
 
       try {
         const { data: { session } } = await sb.auth.getSession();
@@ -1026,3 +911,5 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   </script>
 </body>
 </html>
+
+            
