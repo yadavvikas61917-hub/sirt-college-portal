@@ -108,10 +108,14 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       <!-- Post New Company Drive Drawer -->
       <form id="post-drive-box" hidden class="p-gutter-md rounded-lg bg-light-surface-container-low border border-light-primary flex flex-col gap-gutter-sm" onsubmit="publishDrive(event)">
         <h2 class="font-title text-title-md text-light-on-surface">Post Company Drive &amp; Criteria</h2>
-        <input id="drive-company-input" type="text" required placeholder="Company Name (e.g. Wipro Turbo)" class="w-full min-h-10 px-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-md">
-        <div class="grid grid-cols-2 gap-gutter-sm">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+          <input id="drive-company-input" type="text" required placeholder="Company Name (e.g. TCS Digital)" class="w-full min-h-10 px-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-md">
+          <input id="drive-role-input" type="text" placeholder="Role Title (e.g. Software Engineer)" class="w-full min-h-10 px-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-md">
+        </div>
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-gutter-sm">
           <input id="drive-cgpa-input" type="number" step="0.01" min="0" max="10" placeholder="Min CGPA (e.g. 7.5)" class="w-full min-h-10 px-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant font-mono text-body-sm">
           <input id="drive-branch-input" type="text" placeholder="Branches (CSE, AIML or ALL)" class="w-full min-h-10 px-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-sm">
+          <input id="drive-package-input" type="text" placeholder="Package (e.g. 7 LPA)" class="col-span-2 sm:col-span-1 w-full min-h-10 px-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant font-mono text-body-sm">
         </div>
         <button id="drive-submit-btn" type="submit" class="min-h-10 rounded bg-light-primary text-light-on-primary font-body text-label-lg disabled:opacity-60">Publish to Eligible Students</button>
         <span id="drive-posted" hidden class="font-body text-body-sm text-light-success">Drive published to SIRT students!</span>
@@ -182,7 +186,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     let selectedDriveId = 'ALL';
     let studentsCache = [];
     let resumeByOwnerId = {};
-    let scheduledSet = new Set();
+    let appsByKey = {};
     let activeMsgStudent = null;
 
     function makeEl(tag, className, text) {
@@ -241,15 +245,15 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       return drivesCache.find(d => d.id === selectedDriveId) || null;
     }
 
-    function scheduleKey(driveId, studentId) {
-      return (driveId || 'ALL') + ':' + studentId;
+    function appKey(driveId, studentId) {
+      return driveId + ':' + studentId;
     }
 
     async function loadDrives() {
       const { data, error } = await sb
-        .from('placement_drives')
+        .from('drives')
         .select('*')
-        .eq('is_active', true)
+        .eq('status', 'active')
         .order('created_at', { ascending: false });
 
       if (error) {
@@ -294,8 +298,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     async function publishDrive(e) {
       e.preventDefault();
       const comp = document.getElementById('drive-company-input').value.trim();
-      const cgpaRaw = document.getElementById('drive-cgpa-input').value.trim();
+      const roleTitle = document.getElementById('drive-role-input').value.trim() || 'Graduate Trainee';
+            const cgpaRaw = document.getElementById('drive-cgpa-input').value.trim();
       const branchesRaw = document.getElementById('drive-branch-input').value.trim();
+      const packageLpa = document.getElementById('drive-package-input').value.trim();
 
       if (!comp) {
         showToast('Company name enter karein.', 'error');
@@ -303,19 +309,24 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       }
 
       const minCgpa = cgpaRaw === '' ? 0 : Math.min(10, Math.max(0, Number(cgpaRaw) || 0));
-      const allowedBranches = branchesRaw || 'ALL';
+      const parsedBranches = branchesRaw
+        ? branchesRaw.split(/[,/\s]+/).map(b => b.trim().toUpperCase()).filter(Boolean)
+        : ['ALL'];
+      const eligibleBranches = parsedBranches.length > 0 ? parsedBranches : ['ALL'];
 
       const btn = document.getElementById('drive-submit-btn');
       btn.disabled = true;
       try {
         const { data, error } = await sb
-          .from('placement_drives')
+          .from('drives')
           .insert({
             company_name: comp,
+            role_title: roleTitle,
+            package_lpa: packageLpa || null,
             min_cgpa: minCgpa,
-             allowed_branches: allowedBranches,
-            posted_by: currentUser.id,
-            is_active: true
+            eligible_branches: eligibleBranches,
+            status: 'active',
+            posted_by: currentUser.id
           })
           .select()
           .single();
@@ -326,8 +337,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         }
 
         document.getElementById('drive-company-input').value = '';
+        document.getElementById('drive-role-input').value = '';
         document.getElementById('drive-cgpa-input').value = '';
         document.getElementById('drive-branch-input').value = '';
+        document.getElementById('drive-package-input').value = '';
         document.getElementById('drive-posted').hidden = false;
 
         if (data && data.id) {
@@ -341,7 +354,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     }
 
     async function loadStudentsAndResumes() {
-      const [{ data: students, error: sErr }, { data: resumes }, { data: schedules }] = await Promise.all([
+      const [{ data: students, error: sErr }, { data: resumes }, { data: apps }] = await Promise.all([
         sb
           .from('profiles')
           .select('id, full_name, email, branch, section, enrollment_or_id, phone, photo_url, cgpa, skills, approval_status')
@@ -354,8 +367,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           .eq('is_binned', false)
           .order('created_at', { ascending: false }),
         sb
-          .from('placement_schedules')
-          .select('drive_id, student_id')
+          .from('applications')
+          .select('*')
       ]);
 
       if (sErr) {
@@ -373,9 +386,9 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         }
       });
 
-      scheduledSet = new Set();
-      (schedules || []).forEach(sc => {
-        scheduledSet.add(scheduleKey(sc.drive_id, sc.student_id));
+      appsByKey = {};
+      (apps || []).forEach(a => {
+        appsByKey[appKey(a.drive_id, a.student_id)] = a;
       });
 
       renderShortlistedStudents();
@@ -387,12 +400,13 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       const studentCgpa = Number(student.cgpa || 0);
       if (minCgpa > 0 && studentCgpa < minCgpa) return false;
 
-      const allowed = String(drive.allowed_branches || 'ALL').trim().toUpperCase();
-      if (!allowed || allowed === 'ALL') return true;
+      const branches = Array.isArray(drive.eligible_branches)
+        ? drive.eligible_branches.map(b => String(b).trim().toUpperCase()).filter(Boolean)
+        : [];
+      if (branches.length === 0 || branches.includes('ALL')) return true;
 
-      const branchList = allowed.split(/[,/\s]+/).filter(Boolean);
       const stuBranch = String(student.branch || '').trim().toUpperCase();
-      return branchList.includes(stuBranch);
+      return branches.includes(stuBranch);
     }
 
     function computeMatchScore(student, hasResume) {
@@ -415,6 +429,11 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       const eligible = studentsCache
         .filter(s => matchesDrive(s, drive))
         .sort((a, b) => {
+          if (drive) {
+            const appA = appsByKey[appKey(drive.id, a.id)] ? 1 : 0;
+            const appB = appsByKey[appKey(drive.id, b.id)] ? 1 : 0;
+            if (appB !== appA) return appB - appA;
+          }
           const rDiff = (resumeByOwnerId[b.id] ? 1 : 0) - (resumeByOwnerId[a.id] ? 1 : 0);
           if (rDiff !== 0) return rDiff;
           return Number(b.cgpa || 0) - Number(a.cgpa || 0);
@@ -431,6 +450,9 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
       eligible.forEach((student, idx) => {
         const resumeDoc = resumeByOwnerId[student.id] || null;
+        const app = drive ? (appsByKey[appKey(drive.id, student.id)] || null) : null;
+        const isScheduled = Boolean(app && (app.status === 'shortlisted' || app.status === 'selected'));
+
         const card = makeEl('article', 'p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant shadow-sm flex flex-col gap-gutter-sm');
 
         const top = makeEl('div', 'flex items-center justify-between gap-gutter-sm');
@@ -453,11 +475,15 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           ? ('CGPA ' + Number(student.cgpa).toFixed(2))
           : 'CGPA —';
 
+        const subText = app && app.status === 'applied'
+          ? (computeMatchScore(student, Boolean(resumeDoc)) + ' • Applied')
+          : computeMatchScore(student, Boolean(resumeDoc));
+
         const info = makeEl('div', 'flex flex-col min-w-0');
         info.append(
           makeEl('h2', 'font-title text-title-md text-light-on-surface truncate', student.full_name || 'Student'),
           makeEl('span', 'font-mono text-body-sm text-light-primary truncate', (student.branch || 'DEPT') + ' Sec ' + (student.section || '—') + ' • ' + cgpaLabel),
-          makeEl('span', 'font-body text-body-sm text-light-on-surface-variant truncate', computeMatchScore(student, Boolean(resumeDoc)))
+          makeEl('span', 'font-body text-body-sm text-light-on-surface-variant truncate', subText)
         );
         left.append(avatarWrap, info);
 
@@ -477,8 +503,6 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         resBtn.type = 'button';
         resBtn.addEventListener('click', () => openResumePreview(student, resumeDoc));
 
-        const driveIdForSchedule = drive ? drive.id : null;
-        const isScheduled = scheduledSet.has(scheduleKey(driveIdForSchedule, student.id));
         const schBtn = makeEl(
           'button',
           isScheduled
@@ -488,7 +512,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         );
         schBtn.type = 'button';
         schBtn.disabled = isScheduled;
-        schBtn.addEventListener('click', () => scheduleInterview(student, driveIdForSchedule, schBtn));
+        schBtn.addEventListener('click', () => scheduleInterview(student, drive, resumeDoc, schBtn));
 
         actions.append(msgBtn, resBtn, schBtn);
         card.append(top, actions);
@@ -516,12 +540,11 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       const btn = document.getElementById('tnp-msg-btn');
       btn.disabled = true;
       try {
-        const drive = getSelectedDrive();
-        const { error } = await sb.from('placement_messages').insert({
-          student_id: activeMsgStudent.id,
+        const { error } = await sb.from('messages').insert({
           sender_id: currentUser.id,
-          drive_id: drive ? drive.id : null,
-          message: text
+          recipient_id: activeMsgStudent.id,
+          body: text,
+          is_read: false
         });
         if (error) {
           showToast('Message send failed: ' + error.message, 'error');
@@ -571,28 +594,47 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       box.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     }
 
-    async function scheduleInterview(student, driveId, btn) {
-      btn.disabled = true;
-      const key = scheduleKey(driveId, student.id);
-      if (scheduledSet.has(key)) return;
-
-      const { error } = await sb.from('placement_schedules').insert({
-        drive_id: driveId,
-        student_id: student.id,
-        scheduled_by: currentUser.id,
-        status: 'scheduled'
-      });
-
-      if (error) {
-        btn.disabled = false;
-        showToast('Schedule failed: ' + error.message, 'error');
+    async function scheduleInterview(student, drive, resumeDoc, btn) {
+      if (!drive) {
+        showToast('Schedule karne ke liye upar Active Drives mein se koi company select karein.', 'error');
         return;
       }
 
-      scheduledSet.add(key);
+      btn.disabled = true;
+      const key = appKey(drive.id, student.id);
+      const existingApp = appsByKey[key] || null;
+
+      let res;
+      if (existingApp) {
+        res = await sb
+          .from('applications')
+          .update({ status: 'shortlisted' })
+          .eq('id', existingApp.id)
+          .select()
+          .single();
+      } else {
+        res = await sb
+          .from('applications')
+          .insert({
+            drive_id: drive.id,
+            student_id: student.id,
+            resume_doc_id: resumeDoc ? resumeDoc.id : null,
+            status: 'shortlisted'
+          })
+          .select()
+          .single();
+      }
+
+      if (res.error) {
+        btn.disabled = false;
+        showToast('Schedule failed: ' + res.error.message, 'error');
+        return;
+      }
+
+      appsByKey[key] = res.data;
       btn.textContent = 'Scheduled ✓';
       btn.className = 'px-gutter-sm min-h-10 rounded bg-light-success-container text-light-on-success-container font-body text-label-sm';
-      showToast((student.full_name || 'Student') + ' ka interview schedule ho gaya!', 'success');
+      showToast((student.full_name || 'Student') + ' ko ' + drive.company_name + ' ke liye shortlist & schedule kar diya gaya!', 'success');
     }
 
     document.addEventListener('DOMContentLoaded', async () => {
