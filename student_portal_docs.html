@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Student Portal &amp; Docs — SIRT Bhopal</title>
+  <title>Student Portal &amp; Document Vault — SIRT Bhopal</title>
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
   <script id="tailwind-config">
 globalThis.tailwind = globalThis.tailwind || {};
@@ -24,25 +24,11 @@ globalThis.tailwind.config = {
         'light-gold': '#765B00', 'light-on-gold': '#FFFFFF', 'light-gold-container': '#FFDF94', 'light-on-gold-container': '#251A00',
         'light-success': '#0B6D36', 'light-on-success': '#FFFFFF', 'light-success-container': '#9EF6B0', 'light-on-success-container': '#00210B',
         'light-warning': '#9B4500', 'light-on-warning': '#FFFFFF', 'light-warning-container': '#FFDBCA', 'light-on-warning-container': '#331200',
-        'dark-primary': '#FFB3AC', 'dark-on-primary': '#680007', 'dark-primary-container': '#8B1A1A', 'dark-on-primary-container': '#FF9A91',
-        'dark-secondary': '#F7BC62', 'dark-on-secondary': '#442C00', 'dark-secondary-container': '#875A00', 'dark-on-secondary-container': '#FFDBA9',
-        'dark-tertiary': '#96CCF8', 'dark-on-tertiary': '#00344F', 'dark-tertiary-container': '#004C71', 'dark-on-tertiary-container': '#86BCE7',
-        'dark-error': '#FFB4AB', 'dark-on-error': '#690005', 'dark-error-container': '#93000A', 'dark-on-error-container': '#FFDAD6',
-        'dark-background': '#181210', 'dark-on-background': '#EDE0DC', 'dark-surface': '#181210', 'dark-surface-dim': '#181210', 'dark-surface-bright': '#3F3835',
-        'dark-surface-container-lowest': '#120D0B', 'dark-surface-container-low': '#201A18', 'dark-surface-container': '#241E1C',
-        'dark-surface-container-high': '#2F2926', 'dark-surface-container-highest': '#3A3331',
-        'dark-on-surface': '#EDE0DC', 'dark-surface-variant': '#58413F', 'dark-on-surface-variant': '#E0BFBC',
-        'dark-outline': '#A78A87', 'dark-outline-variant': '#58413F', 'dark-inverse-surface': '#EDE0DC', 'dark-inverse-on-surface': '#362F2C', 'dark-inverse-primary': '#AC322E',
-        'dark-gold': '#EEC148', 'dark-on-gold': '#3E2E00', 'dark-gold-container': '#594400', 'dark-on-gold-container': '#FFDF94',
-        'dark-success': '#82D996', 'dark-on-success': '#003918', 'dark-success-container': '#005226', 'dark-on-success-container': '#9EF6B0',
-        'dark-warning': '#FFB68E', 'dark-on-warning': '#532200', 'dark-warning-container': '#763300', 'dark-on-warning-container': '#FFDBCA',
       },
       borderRadius: { 'sm': '8px', 'DEFAULT': '12px', 'md': '12px', 'lg': '16px', 'xl': '20px', 'full': '9999px' },
       spacing: { 'gutter-xs': '4px', 'gutter-sm': '8px', 'gutter-md': '12px', 'gutter-lg': '16px', 'gutter-xl': '24px', 'section': '24px', 'page-margin': '16px' },
       fontFamily: { 'display': ['"Wix Madefor Display"', 'sans-serif'], 'headline': ['"Wix Madefor Display"', 'sans-serif'], 'title': ['"Wix Madefor Display"', 'sans-serif'], 'body': ['"Instrument Sans"', 'sans-serif'], 'label': ['"Instrument Sans"', 'sans-serif'], 'mono': ['"Source Code Pro"', 'monospace'] },
       fontSize: {
-        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
-        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
         'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
         'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
         'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
@@ -53,13 +39,9 @@ globalThis.tailwind.config = {
         'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
         'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
       },
-      transitionDuration: { 'state-change': '120ms', 'surface-enter': '220ms', 'surface-exit': '150ms' },
-      transitionDelay: { 'state-change': '0ms', 'surface-enter': '0ms', 'surface-exit': '0ms' },
-      transitionTimingFunction: { 'state-change': 'ease-out', 'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)', 'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)' },
     },
   },
 };
-if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   </script>
   <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@600;700&amp;display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
@@ -73,13 +55,13 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 <body class="bg-light-surface text-light-on-surface font-body antialiased">
   <div class="min-h-screen w-full max-w-md md:max-w-3xl lg:max-w-4xl mx-auto bg-light-surface flex flex-col">
 
-    <!-- Website Top Navigation Header (Student Only) -->
+    <!-- Top Header -->
     <header class="sticky top-0 z-20 bg-light-surface-container-lowest border-b border-light-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
       <div class="flex items-center gap-gutter-sm min-w-0">
         <img src="./sirt_logo_bc5248.gif.gif" alt="SIRT Logo" class="w-9 h-9 rounded-sm object-contain bg-light-surface-container-lowest border border-light-outline-variant p-0.5 shrink-0">
         <div class="flex flex-col min-w-0">
           <span class="font-headline text-title-md text-light-on-surface leading-tight truncate">SIRT Student Web</span>
-          <span id="header-branch-section" class="font-mono text-label-sm text-light-primary truncate">Loading...</span>
+          <span id="header-dept-section" class="font-mono text-label-sm text-light-primary truncate">Loading...</span>
         </div>
       </div>
       <div class="flex items-center gap-gutter-xs shrink-0">
@@ -94,16 +76,16 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     <!-- Main Content -->
     <main class="flex-1 px-page-margin py-gutter-lg flex flex-col gap-gutter-lg">
 
-      <!-- Student Profile & Photo Upload Strip -->
+      <!-- Student Identity Card -->
       <section class="p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant shadow-sm flex items-center justify-between gap-gutter-md">
         <div class="flex items-center gap-gutter-md min-w-0">
           <div class="w-14 h-14 shrink-0 rounded-full overflow-hidden border-2 border-light-primary bg-light-surface-container-high flex items-center justify-center text-light-primary">
-            <img id="profile-avatar-img" hidden alt="Student profile photo" class="w-full h-full object-cover">
+            <img id="profile-avatar-img" hidden alt="Student Profile Photo" class="w-full h-full object-cover">
             <span id="profile-avatar-fallback" class="material-symbols-outlined text-[28px]" aria-hidden="true">person</span>
           </div>
           <div class="flex flex-col min-w-0">
             <h1 id="profile-name" class="font-headline text-headline-md text-light-on-surface truncate">Loading profile...</h1>
-            <span id="profile-enrollment" class="font-mono text-mono-md text-light-on-surface-variant truncate">—</span>
+            <span id="profile-enrollment" class="font-mono text-mono-md text-light-primary truncate">—</span>
             <span id="profile-meta" class="font-body text-body-sm text-light-on-surface-variant truncate">—</span>
           </div>
         </div>
@@ -116,163 +98,224 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
       <p id="global-toast" hidden role="status" aria-live="polite" class="p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant font-body text-body-sm text-light-primary"></p>
 
-      <!-- Student Website Navigation Bar: Docs | Placement | Notices | Teachers -->
-      <nav aria-label="Student website sections" role="tablist" class="flex items-center gap-gutter-xs overflow-x-auto pb-1 border-b border-light-outline-variant">
-        <button role="tab" type="button" id="st-tab-docs" aria-selected="true" onclick="switchStudentTab('docs')" class="shrink-0 min-h-10 px-gutter-md rounded-t bg-light-primary text-light-on-primary font-body text-label-sm flex items-center gap-1.5">
-          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">folder_open</span>
+      <!-- Tabs: Documents | Placement | Notices | Teachers -->
+      <div role="tablist" aria-label="Student portal sections" class="flex items-center overflow-x-auto p-gutter-xs rounded bg-light-surface-container-high gap-gutter-xs">
+        <button role="tab" type="button" id="st-tab-docs" aria-selected="true" onclick="switchStudentTab('docs')" class="shrink-0 min-h-10 px-gutter-md rounded-sm bg-light-surface-container-lowest text-light-primary shadow-sm font-body text-label-sm flex items-center justify-center gap-1">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">folder</span>
           <span>Documents</span>
         </button>
-        <button role="tab" type="button" id="st-tab-placement" aria-selected="false" onclick="switchStudentTab('placement')" class="shrink-0 min-h-10 px-gutter-md rounded-t bg-light-surface-container-low text-light-on-surface-variant font-body text-label-sm flex items-center gap-1.5">
+        <button role="tab" type="button" id="st-tab-placement" aria-selected="false" onclick="switchStudentTab('placement')" class="shrink-0 min-h-10 px-gutter-md rounded-sm text-light-on-surface-variant font-body text-label-sm flex items-center justify-center gap-1">
           <span class="material-symbols-outlined text-[16px]" aria-hidden="true">work</span>
           <span>Placement</span>
         </button>
-        <button role="tab" type="button" id="st-tab-notices" aria-selected="false" onclick="switchStudentTab('notices')" class="shrink-0 min-h-10 px-gutter-md rounded-t bg-light-surface-container-low text-light-on-surface-variant font-body text-label-sm flex items-center gap-1.5">
+        <button role="tab" type="button" id="st-tab-notices" aria-selected="false" onclick="switchStudentTab('notices')" class="shrink-0 min-h-10 px-gutter-md rounded-sm text-light-on-surface-variant font-body text-label-sm flex items-center justify-center gap-1">
           <span class="material-symbols-outlined text-[16px]" aria-hidden="true">campaign</span>
           <span>Notices</span>
         </button>
-        <button role="tab" type="button" id="st-tab-teachers" aria-selected="false" onclick="switchStudentTab('teachers')" class="shrink-0 min-h-10 px-gutter-md rounded-t bg-light-surface-container-low text-light-on-surface-variant font-body text-label-sm flex items-center gap-1.5">
+        <button role="tab" type="button" id="st-tab-teachers" aria-selected="false" onclick="switchStudentTab('teachers')" class="shrink-0 min-h-10 px-gutter-md rounded-sm text-light-on-surface-variant font-body text-label-sm flex items-center justify-center gap-1">
           <span class="material-symbols-outlined text-[16px]" aria-hidden="true">groups</span>
           <span>Teachers</span>
         </button>
-      </nav>
+      </div>
 
-      <!-- TAB 1: DOCUMENTS VAULT -->
-      <section id="panel-docs" class="flex flex-col gap-gutter-md">
+      <!-- TAB 1: DOCUMENT VAULT -->
+      <section id="st-panel-docs" class="flex flex-col gap-gutter-md">
         <div class="flex items-center justify-between gap-gutter-sm">
           <h2 class="font-headline text-title-md text-light-on-surface">My Document Vault</h2>
-          <button type="button" onclick="toggleUploadBox()" class="inline-flex items-center gap-1.5 min-h-10 px-gutter-md rounded bg-light-primary text-light-on-primary font-body text-label-sm">
+          <button type="button" onclick="toggleDocUploadBox()" class="inline-flex items-center gap-1.5 min-h-10 px-gutter-md rounded bg-light-primary text-light-on-primary font-body text-label-sm">
             <span class="material-symbols-outlined text-[16px]" aria-hidden="true">upload_file</span>
             <span>Upload Doc</span>
           </button>
         </div>
 
-        <!-- Quick Upload Drawer -->
-        <div id="upload-box" hidden class="p-gutter-md rounded-lg bg-light-surface-container-low border border-light-primary flex flex-col gap-gutter-sm">
+        <!-- Upload Box -->
+        <div id="st-upload-box" hidden class="p-gutter-md rounded-lg bg-light-surface-container-low border border-light-primary flex flex-col gap-gutter-sm">
+          <span class="font-title text-title-md text-light-on-surface">Upload New Document</span>
+          <select id="st-upload-folder" class="w-full min-h-10 px-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-sm">
+            <option value="Certificates">Certificates</option>
+            <option value="Time Table">Time Table</option>
+            <option value="Important Docs">Important Docs</option>
+          </select>
+          <input id="st-upload-title" type="text" placeholder="Custom document name (Optional)" class="w-full min-h-10 px-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-sm">
+          <input id="st-upload-file" type="file" accept=".pdf,image/*,.doc,.docx" onchange="uploadStudentDoc(this)" class="font-body text-body-sm text-light-on-surface">
+          <span class="font-body text-body-sm text-light-on-surface-variant">PDF, JPG, PNG, DOC · Max 10 MB</span>
+        </div>
+
+        <!-- Category & Bin Filter Pills -->
+        <div class="flex items-center gap-gutter-xs overflow-x-auto pb-1">
+          <button type="button" id="pill-ALL" onclick="filterStudentDocs('ALL')" class="doc-pill shrink-0 px-gutter-md py-1.5 rounded-full bg-light-primary text-light-on-primary font-body text-label-sm">All (0)</button>
+          <button type="button" id="pill-Certificates" onclick="filterStudentDocs('Certificates')" class="doc-pill shrink-0 px-gutter-md py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-label-sm">Certificates</button>
+          <button type="button" id="pill-Time Table" onclick="filterStudentDocs('Time Table')" class="doc-pill shrink-0 px-gutter-md py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-label-sm">Time Table</button>
+          <button type="button" id="pill-Important Docs" onclick="filterStudentDocs('Important Docs')" class="doc-pill shrink-0 px-gutter-md py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-label-sm">Important Docs</button>
+          <button type="button" id="pill-BIN" onclick="filterStudentDocs('BIN')" class="doc-pill shrink-0 px-gutter-md py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-label-sm">Bin (0)</button>
+        </div>
+
+        <p id="doc-toast" hidden role="status" aria-live="polite" class="p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant font-body text-body-sm text-light-primary"></p>
+
+        <!-- Inline Rename / Move Action Box (works smoothly on mobile) -->
+        <div id="doc-edit-box" hidden class="p-gutter-md rounded-lg bg-light-surface-container-low border border-light-primary flex flex-col gap-gutter-sm">
           <div class="flex items-center justify-between">
-            <span class="font-title text-title-md text-light-on-surface">Upload to Category</span>
-            <button type="button" onclick="toggleUploadBox()" aria-label="Close upload drawer" class="text-light-on-surface-variant p-1">
+            <span id="doc-edit-heading" class="font-title text-title-md text-light-on-surface">Edit Document</span>
+            <button type="button" onclick="closeDocEditBox()" class="text-light-on-surface-variant p-1">
               <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
             </button>
           </div>
-          <select id="st-upload-cat" class="w-full min-h-[40px] px-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-sm">
-            <option value="Certificate">Certificate</option>
-            <option value="Important Document">Important Document</option>
+          <input id="doc-rename-input" hidden type="text" placeholder="Enter new document name" class="w-full min-h-10 px-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-sm">
+          <select id="doc-move-select" hidden class="w-full min-h-10 px-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-sm">
+            <option value="Certificates">Certificates</option>
             <option value="Time Table">Time Table</option>
-            <option value="Marksheet">Marksheet</option>
+            <option value="Important Docs">Important Docs</option>
           </select>
-          <input id="st-upload-file" type="file" accept=".pdf,image/*,.doc,.docx" onchange="addStudentDoc(this)" class="font-body text-body-sm text-light-on-surface">
-          <span class="font-body text-body-sm text-light-on-surface-variant">Max file size: 10 MB (PDF, Image, DOC/DOCX)</span>
-          <p id="st-upload-status" hidden class="font-body text-body-sm" role="status" aria-live="polite"></p>
+          <div class="flex items-center gap-gutter-sm">
+            <button type="button" id="doc-edit-save-btn" onclick="saveDocEdit()" class="flex-1 min-h-10 rounded bg-light-primary text-light-on-primary font-body text-label-sm">Save Changes</button>
+            <button type="button" onclick="closeDocEditBox()" class="px-gutter-md min-h-10 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-label-sm">Cancel</button>
+          </div>
         </div>
 
-        <!-- Category Filter Pills -->
-        <div class="flex items-center gap-gutter-xs overflow-x-auto pb-1">
-          <button id="pill-all" type="button" onclick="filterDocs('all', this)" class="st-cat-pill shrink-0 px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-body text-label-sm">All (0)</button>
-          <button type="button" onclick="filterDocs('Certificate', this)" class="st-cat-pill shrink-0 px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-label-sm">Certificates</button>
-          <button type="button" onclick="filterDocs('Time Table', this)" class="st-cat-pill shrink-0 px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-label-sm">Time Table</button>
-          <button type="button" onclick="filterDocs('Important Document', this)" class="st-cat-pill shrink-0 px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-label-sm">Important Docs</button>
-          <button type="button" onclick="filterDocs('Marksheet', this)" class="st-cat-pill shrink-0 px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-label-sm">Marksheet</button>
-          <button type="button" onclick="filterDocs('Resume', this)" class="st-cat-pill shrink-0 px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-label-sm">Resume</button>
-          <button id="pill-bin" type="button" onclick="filterDocs('Bin', this)" class="st-cat-pill shrink-0 px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-label-sm">Bin (0)</button>
+        <!-- Inline Document Viewer Drawer -->
+        <div id="doc-viewer-box" hidden class="p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-primary shadow-sm flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span id="doc-viewer-title" class="font-title text-title-md text-light-on-surface truncate">Document Preview</span>
+            <div class="flex items-center gap-gutter-xs shrink-0">
+              <a id="doc-viewer-open-link" href="#" target="_blank" rel="noopener noreferrer" class="px-gutter-sm py-1 rounded bg-light-primary text-light-on-primary font-body text-label-sm">Open Full</a>
+              <button type="button" onclick="document.getElementById('doc-viewer-box').hidden=true" class="text-light-on-surface-variant p-1">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+              </button>
+            </div>
+          </div>
+          <div id="doc-viewer-content" class="w-full rounded overflow-hidden bg-light-surface-container-low border border-light-outline-variant"></div>
         </div>
 
-        <p id="doc-action-toast" hidden role="status" aria-live="polite" class="p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant font-body text-body-sm text-light-primary"></p>
-
-        <div id="docs-list" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+        <!-- Documents List -->
+        <div id="st-docs-list" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
           <p class="font-body text-body-sm text-light-on-surface-variant">Loading documents...</p>
         </div>
       </section>
 
-      <!-- TAB 2: IMPORTANT NOTICES & COLLEGE FEEDBACK -->
-      <section id="panel-notices" hidden class="flex flex-col gap-gutter-md">
-        <h2 class="font-headline text-title-md text-light-on-surface">Important Campus Notices</h2>
+      <!-- TAB 2: PLACEMENT ELIGIBILITY & DRIVES -->
+      <section id="st-panel-placement" hidden class="flex flex-col gap-gutter-md">
 
-        <div id="notices-list" class="flex flex-col gap-gutter-md">
+        <!-- Shortlisted Banner (auto shown when shortlisted by Placement Officer) -->
+        <div id="shortlisted-banner" hidden class="p-gutter-md rounded-lg bg-light-success-container text-light-on-success-container flex items-start gap-gutter-sm">
+          <span class="material-symbols-outlined text-[22px] shrink-0 mt-0.5" aria-hidden="true">verified</span>
+          <div class="flex flex-col">
+            <span class="font-title text-title-md">Your Resume is Shortlisted!</span>
+            <span id="shortlisted-banner-text" class="font-body text-body-sm"></span>
+          </div>
+        </div>
+
+        <!-- Step-by-Step Eligibility Checker Card -->
+        <div class="p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant shadow-sm flex flex-col gap-gutter-md">
+          <div class="flex flex-col gap-0.5">
+            <h2 class="font-headline text-title-md text-light-on-surface">Placement Eligibility Checker</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Step 1: CGPA daalein · Step 2: Marksheet &amp; Resume upload karein · Step 3: Check Eligibility dabayein.</p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-body text-label-sm text-light-on-surface">Your Current CGPA <span class="text-light-error">*</span></span>
+              <input id="pl-cgpa-input" type="number" step="0.01" min="0" max="10" placeholder="e.g. 8.45" class="w-full min-h-10 px-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant font-mono text-body-md">
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-body text-label-sm text-light-on-surface">Key Skills (Optional)</span>
+              <input id="pl-skills-input" type="text" placeholder="e.g. Java, Python, React, SQL" class="w-full min-h-10 px-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant font-body text-body-sm">
+            </label>
+          </div>
+
+          <!-- Marksheet Upload Row -->
+          <div class="p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+            <div class="flex flex-col min-w-0">
+              <span class="font-body text-label-lg text-light-on-surface">1. Latest Marksheet <span class="text-light-error">*</span></span>
+              <span id="marksheet-status" class="font-body text-body-sm text-light-on-surface-variant truncate">Not uploaded yet</span>
+            </div>
+            <div class="flex items-center gap-gutter-xs shrink-0">
+                            <button type="button" id="view-marksheet-btn" hidden onclick="viewSpecialDoc('marksheet')" class="px-gutter-sm py-1.5 rounded bg-light-surface-container text-light-on-surface font-body text-label-sm">View</button>
+              <label class="cursor-pointer px-gutter-md py-1.5 rounded bg-light-surface-container-lowest border border-light-primary text-light-primary font-body text-label-sm">
+                <span id="marksheet-btn-text">Upload</span>
+                <input id="pl-marksheet-input" type="file" accept=".pdf,image/*" class="hidden" onchange="uploadSpecialDoc(this, 'marksheet')">
+              </label>
+            </div>
+          </div>
+
+          <!-- Resume Upload Row -->
+          <div class="p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+            <div class="flex flex-col min-w-0">
+              <span class="font-body text-label-lg text-light-on-surface">2. Updated Resume (PDF) <span class="text-light-error">*</span></span>
+              <span id="resume-status" class="font-body text-body-sm text-light-on-surface-variant truncate">Not uploaded yet</span>
+            </div>
+            <div class="flex items-center gap-gutter-xs shrink-0">
+              <button type="button" id="view-resume-btn" hidden onclick="viewSpecialDoc('resume')" class="px-gutter-sm py-1.5 rounded bg-light-surface-container text-light-on-surface font-body text-label-sm">View</button>
+              <label class="cursor-pointer px-gutter-md py-1.5 rounded bg-light-surface-container-lowest border border-light-primary text-light-primary font-body text-label-sm">
+                <span id="resume-btn-text">Upload</span>
+                <input id="pl-resume-input" type="file" accept=".pdf,.doc,.docx,image/*" class="hidden" onchange="uploadSpecialDoc(this, 'resume')">
+              </label>
+            </div>
+          </div>
+
+          <button type="button" id="check-elig-btn" onclick="checkPlacementEligibility()" class="w-full min-h-11 rounded bg-light-primary text-light-on-primary font-body text-label-lg inline-flex items-center justify-center gap-1.5 disabled:opacity-60">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">fact_check</span>
+            <span>Check Company Eligibility</span>
+          </button>
+
+          <p id="pl-toast" hidden role="status" aria-live="polite" class="p-gutter-sm rounded font-body text-body-sm"></p>
+        </div>
+
+        <!-- Eligibility Results (Revealed ONLY after clicking Check Eligibility) -->
+        <div id="eligibility-results-section" hidden class="flex flex-col gap-gutter-md">
+          <div id="eligibility-summary-bar" class="p-gutter-md rounded-lg bg-light-gold-container text-light-on-gold-container font-title text-title-md"></div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <h3 class="font-headline text-title-md text-light-success">Eligible Companies (Aap Apply Kar Sakte Hain)</h3>
+            <div id="eligible-drives-list" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md"></div>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <h3 class="font-headline text-title-md text-light-on-surface-variant">Other Campus Drives (Not Eligible)</h3>
+            <div id="ineligible-drives-list" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md"></div>
+          </div>
+        </div>
+
+        <!-- Placement Cell Messages -->
+        <div class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+          <h3 class="font-headline text-title-md text-light-on-surface">Messages from T&amp;P / Campus</h3>
+          <div id="st-messages-list" class="flex flex-col gap-gutter-sm">
+            <p class="font-body text-body-sm text-light-on-surface-variant">Loading messages...</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 3: NOTICES & FEEDBACK -->
+      <section id="st-panel-notices" hidden class="flex flex-col gap-gutter-md">
+        <h2 class="font-headline text-title-md text-light-on-surface">Department &amp; Campus Notices</h2>
+        <div id="st-notices-list" class="flex flex-col gap-gutter-sm">
           <p class="font-body text-body-sm text-light-on-surface-variant">Loading notices...</p>
         </div>
 
-        <!-- Student Feedback Form -->
-        <form id="student-feedback-form" class="p-gutter-md rounded-lg bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-sm" onsubmit="submitFeedback(event)">
-          <h3 class="font-title text-title-md text-light-on-surface">Share Feedback to Improve SIRT</h3>
-          <p id="fb-hod-label" class="font-body text-body-sm text-light-on-surface-variant">Visible to your department teachers &amp; HOD.</p>
-          <select id="fb-category" class="w-full min-h-10 px-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-sm">
-            <option value="general">General</option>
-            <option value="academics">Academics / Classes</option>
-            <option value="labs">Labs / Facilities</option>
-            <option value="placement">Placement Cell</option>
+        <form class="p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant shadow-sm flex flex-col gap-gutter-sm mt-gutter-sm" onsubmit="submitStudentFeedback(event)">
+          <h3 class="font-title text-title-md text-light-on-surface">Send Improvement Feedback to HOD</h3>
+          <select id="fb-category" class="w-full min-h-10 px-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant font-body text-body-sm">
+            <option value="academics">Academics &amp; Classes</option>
+            <option value="labs">Labs &amp; Practical</option>
+            <option value="placement">Placement &amp; Training</option>
+            <option value="library">Library &amp; Facilities</option>
           </select>
-          <textarea id="fb-message" rows="3" placeholder="Write your suggestion for labs, classes, or campus facilities..." class="w-full p-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary"></textarea>
-          <button id="fb-submit-btn" type="submit" class="min-h-10 px-gutter-md rounded bg-light-primary text-light-on-primary font-body text-label-lg disabled:opacity-60">Send Feedback to HOD</button>
-          <p id="fb-status" hidden role="status" aria-live="polite" class="font-body text-body-sm"></p>
+          <textarea id="fb-message" rows="2" required placeholder="Apna feedback yahan likhein..." class="w-full p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant font-body text-body-md"></textarea>
+          <button id="fb-submit-btn" type="submit" class="min-h-10 rounded bg-light-primary text-light-on-primary font-body text-label-lg disabled:opacity-60">Submit Feedback</button>
+          <p id="fb-toast" hidden class="font-body text-body-sm text-light-success"></p>
         </form>
       </section>
 
-      <!-- TAB 3: OWN DEPARTMENT TEACHERS ONLY -->
-      <section id="panel-teachers" hidden class="flex flex-col gap-gutter-md">
-        <div class="p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant flex items-center gap-gutter-sm">
-          <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">visibility_lock</span>
-          <span class="font-body text-body-sm text-light-on-surface-variant">Showing <strong id="teachers-branch-label">Your Department</strong> teachers only. Other branches are hidden.</span>
-        </div>
-
-        <div id="teachers-list" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+      <!-- TAB 4: FACULTY & HOD DIRECTORY -->
+      <section id="st-panel-teachers" hidden class="flex flex-col gap-gutter-md">
+        <h2 class="font-headline text-title-md text-light-on-surface">Department Faculty &amp; HOD</h2>
+        <input type="search" oninput="filterTeachers(this.value)" placeholder="Search teacher or HOD..." class="w-full min-h-10 px-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-sm">
+        <div id="st-teachers-list" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
           <p class="font-body text-body-sm text-light-on-surface-variant">Loading faculty...</p>
-        </div>
-      </section>
-
-            <!-- TAB 4: STUDENT PLACEMENT DRIVES & ELIGIBILITY -->
-      <section id="panel-placement" hidden class="flex flex-col gap-gutter-md">
-        <div id="selected-banner" hidden class="p-gutter-md rounded-lg bg-light-success-container text-light-on-success-container border border-light-success/30 flex flex-col gap-gutter-xs"></div>
-
-        <!-- Placement Cell In-App Messages -->
-        <div id="tp-messages-list" class="flex flex-col gap-gutter-sm"></div>
-
-        <article class="p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant shadow-sm flex flex-col gap-gutter-sm">
-          <div class="flex items-center justify-between gap-gutter-sm">
-            <h3 class="font-title text-title-md text-light-on-surface">Marksheet, CGPA &amp; Resume</h3>
-            <span id="cgpa-pill" class="font-mono text-label-sm px-gutter-sm py-0.5 rounded-full bg-light-gold-container text-light-on-gold-container">CGPA: 0.00</span>
-          </div>
-          <div class="flex items-center gap-gutter-xs">
-            <input id="cgpa-input" type="number" step="0.01" min="0" max="10" value="0.00" aria-label="Enter your CGPA" class="flex-1 min-h-10 px-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant font-mono text-body-md">
-            <button id="cgpa-save-btn" type="button" onclick="saveCgpaAndCheck()" class="min-h-10 px-gutter-md rounded bg-light-primary text-light-on-primary font-body text-label-sm shrink-0 disabled:opacity-60">Check &amp; Save CGPA</button>
-          </div>
-          <p id="cgpa-status" hidden role="status" aria-live="polite" class="font-body text-body-sm"></p>
-
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
-            <div class="p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant flex items-center justify-between gap-gutter-xs">
-              <label class="cursor-pointer flex items-center gap-gutter-xs min-w-0 flex-1">
-                <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0" aria-hidden="true">description</span>
-                <div class="flex flex-col min-w-0">
-                  <span class="font-body text-label-sm text-light-on-surface">Marksheet.pdf</span>
-                  <span id="marksheet-status" class="font-body text-body-sm text-light-on-surface-variant truncate">Not uploaded</span>
-                </div>
-                <input id="marksheet-file-input" type="file" accept=".pdf,image/*" class="hidden" onchange="uploadPlacementDoc(this, 'marksheet')">
-              </label>
-              <button id="marksheet-view-btn" type="button" hidden onclick="openLatestSpecialDoc('marksheet')" class="px-gutter-sm py-1 rounded bg-light-surface-container-lowest border border-light-outline-variant font-body text-label-sm text-light-primary shrink-0">View</button>
-            </div>
-
-            <div class="p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant flex items-center justify-between gap-gutter-xs">
-              <label class="cursor-pointer flex items-center gap-gutter-xs min-w-0 flex-1">
-                <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0" aria-hidden="true">upload_file</span>
-                <div class="flex flex-col min-w-0">
-                  <span class="font-body text-label-sm text-light-on-surface">Resume.pdf</span>
-                  <span id="resume-status" class="font-body text-body-sm text-light-on-surface-variant truncate">Not uploaded</span>
-                </div>
-                <input id="resume-file-input" type="file" accept=".pdf,.doc,.docx,image/*" class="hidden" onchange="uploadPlacementDoc(this, 'resume')">
-              </label>
-              <button id="resume-view-btn" type="button" hidden onclick="openLatestSpecialDoc('resume')" class="px-gutter-sm py-1 rounded bg-light-surface-container-lowest border border-light-outline-variant font-body text-label-sm text-light-primary shrink-0">View</button>
-            </div>
-          </div>
-        </article>
-
-        <p id="drives-status" hidden role="status" aria-live="polite" class="p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant font-body text-body-sm"></p>
-
-        <div id="drives-list" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
-          <p class="font-body text-body-sm text-light-on-surface-variant">Loading placement drives...</p>
         </div>
       </section>
     </main>
 
-    <!-- Student Website Footer -->
+    <!-- Footer -->
     <footer class="mt-auto border-t border-light-outline-variant bg-light-surface-container-lowest px-page-margin py-gutter-md flex flex-col items-center text-center gap-gutter-xs">
       <span class="font-body text-body-sm text-light-on-surface-variant">© 2026 Sagar Institute of Research &amp; Technology (SIRT), Bhopal</span>
       <span id="footer-dept-label" class="font-body text-label-sm text-light-primary">Student Web Portal</span>
@@ -287,30 +330,28 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     const LOGIN_URL = './index.html';
     const MAX_AVATAR_BYTES = 2 * 1024 * 1024;
     const MAX_DOC_BYTES = 10 * 1024 * 1024;
-    const VALID_FOLDERS = ['Certificate', 'Important Document', 'Time Table', 'Marksheet'];
 
     let sb = null;
     let currentUser = null;
-    let currentProfile = null;
-    let docsCache = [];
+    let studentProfile = null;
+    let allDocsCache = [];
+    let currentDocFilter = 'ALL';
+    let editingDoc = null;
+    let editingMode = null;
+
+    let latestMarksheet = null;
+    let latestResume = null;
     let drivesCache = [];
-    let appsMap = {};
-    let currentCatFilter = 'all';
+    let appsByDriveId = {};
+    let eligibilityChecked = false;
+    let teachersCache = [];
+    let teacherQuery = '';
 
-    function bucketForDocType(docType) {
-      if (docType === 'marksheet') return 'marksheets';
-      if (docType === 'resume') return 'resumes';
-      return 'documents';
-    }
-
-    function safeFileName(name) {
-      return String(name || 'file').replace(/[^a-zA-Z0-9._-]/g, '_');
-    }
-
-    function formatSize(bytes) {
-      const b = Number(bytes || 0);
-      if (b < 1024 * 1024) return Math.max(1, Math.round(b / 1024)) + ' KB';
-      return (b / (1024 * 1024)).toFixed(1) + ' MB';
+    function makeEl(tag, className, text) {
+      const el = document.createElement(tag);
+      if (className) el.className = className;
+      if (text !== undefined && text !== null) el.textContent = text;
+      return el;
     }
 
     function formatDate(iso) {
@@ -320,14 +361,17 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       return d.toLocaleDateString('en-IN', { day: '2-digit', month: 'short', year: 'numeric' });
     }
 
-    function makeEl(tag, className, text) {
-      const el = document.createElement(tag);
-      if (className) el.className = className;
-      if (text !== undefined && text !== null) el.textContent = text;
-      return el;
+    function formatSize(bytes) {
+      const b = Number(bytes || 0);
+      if (b < 1024 * 1024) return Math.max(1, Math.round(b / 1024)) + ' KB';
+      return (b / (1024 * 1024)).toFixed(1) + ' MB';
     }
 
-    function showToast(message, type = 'info', targetId = 'doc-action-toast') {
+    function safeFileName(name) {
+      return String(name || 'file').replace(/[^a-zA-Z0-9._-]/g, '_');
+    }
+
+    function showToast(message, type = 'info', targetId = 'doc-toast') {
       const el = document.getElementById(targetId);
       if (!el) return;
       el.hidden = false;
@@ -341,52 +385,28 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       }
     }
 
-    function switchStudentTab(tab) {
-      ['docs', 'placement', 'notices', 'teachers'].forEach(t => {
-        document.getElementById('panel-' + t).hidden = (t !== tab);
-        const btn = document.getElementById('st-tab-' + t);
-        if (t === tab) {
-          btn.setAttribute('aria-selected', 'true');
-          btn.className = 'shrink-0 min-h-10 px-gutter-md rounded-t bg-light-primary text-light-on-primary font-body text-label-sm flex items-center gap-1.5';
-        } else {
-          btn.setAttribute('aria-selected', 'false');
-          btn.className = 'shrink-0 min-h-10 px-gutter-md rounded-t bg-light-surface-container-low text-light-on-surface-variant font-body text-label-sm flex items-center gap-1.5';
-        }
-      });
-    }
-
-    function toggleUploadBox() {
-      const box = document.getElementById('upload-box');
-      box.hidden = !box.hidden;
-      document.getElementById('st-upload-status').hidden = true;
-    }
-
     async function handleSignOut() {
       try {
         if (sb) await sb.auth.signOut();
+      } catch (e) {
+        console.warn('SignOut error:', e);
       } finally {
-        window.location.href = LOGIN_URL;
+        window.location.replace(LOGIN_URL);
       }
     }
 
-    function renderProfile() {
-      const branch = currentProfile.branch || 'N/A';
-      const section = currentProfile.section || '—';
-      const deptText = branch + ' • Section ' + section;
-
-      document.getElementById('header-branch-section').textContent = deptText;
-      document.getElementById('profile-name').textContent = currentProfile.full_name || 'Student';
-      document.getElementById('profile-enrollment').textContent = currentProfile.enrollment_or_id || currentProfile.email || '—';
-      document.getElementById('profile-meta').textContent = branch + ' Dept • Section ' + section;
-      document.getElementById('teachers-branch-label').textContent = branch + ' Department';
-      document.getElementById('fb-hod-label').textContent = 'Visible to ' + branch + ' Department teachers & HOD.';
-      document.getElementById('footer-dept-label').textContent = 'Student Web Portal • ' + deptText;
-
-      const cgpaVal = Number(currentProfile.cgpa || 0);
-      document.getElementById('cgpa-pill').textContent = 'CGPA: ' + cgpaVal.toFixed(2);
-      document.getElementById('cgpa-input').value = cgpaVal.toFixed(2);
-
-      applyAvatar(currentProfile.photo_url);
+    function switchStudentTab(tab) {
+      ['docs', 'placement', 'notices', 'teachers'].forEach(t => {
+        document.getElementById('st-panel-' + t).hidden = (t !== tab);
+        const btn = document.getElementById('st-tab-' + t);
+        if (t === tab) {
+          btn.setAttribute('aria-selected', 'true');
+          btn.className = 'shrink-0 min-h-10 px-gutter-md rounded-sm bg-light-surface-container-lowest text-light-primary shadow-sm font-body text-label-sm flex items-center justify-center gap-1';
+        } else {
+          btn.setAttribute('aria-selected', 'false');
+          btn.className = 'shrink-0 min-h-10 px-gutter-md rounded-sm text-light-on-surface-variant font-body text-label-sm flex items-center justify-center gap-1';
+        }
+      });
     }
 
     function applyAvatar(url) {
@@ -408,59 +428,94 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       });
     }
 
+    function renderStudentProfile() {
+      const branch = studentProfile.branch || 'DEPT';
+      const sec = studentProfile.section || '—';
+      document.getElementById('header-dept-section').textContent = branch + ' • Section ' + sec;
+      document.getElementById('profile-name').textContent = studentProfile.full_name || 'Student';
+      document.getElementById('profile-enrollment').textContent = studentProfile.enrollment_or_id || '—';
+      document.getElementById('profile-meta').textContent = branch + ' Dept • Section ' + sec;
+      document.getElementById('footer-dept-label').textContent = 'Student Web Portal • ' + branch + ' Department';
+
+      if (studentProfile.cgpa !== null && studentProfile.cgpa !== undefined && Number(studentProfile.cgpa) > 0) {
+        document.getElementById('pl-cgpa-input').value = Number(studentProfile.cgpa);
+      }
+      if (studentProfile.skills) {
+        document.getElementById('pl-skills-input').value = studentProfile.skills;
+      }
+      applyAvatar(studentProfile.photo_url);
+    }
+
     async function uploadStudentPhoto(input) {
       const file = input.files && input.files[0];
       if (!file) return;
       if (!file.type.startsWith('image/')) {
         input.value = '';
-        showToast('Sirf image file (JPG, PNG, WebP) upload karein.', 'error', 'global-toast');
+        showToast('Sirf image file (JPG/PNG/WebP) upload karein.', 'error', 'global-toast');
         return;
       }
       if (file.size > MAX_AVATAR_BYTES) {
         input.value = '';
-        showToast('Profile photo 2 MB se chhoti honi chahiye.', 'error', 'global-toast');
+        showToast('Photo 2 MB se chhoti honi chahiye.', 'error', 'global-toast');
         return;
       }
+
+      const localPreviewUrl = URL.createObjectURL(file);
+      applyAvatar(localPreviewUrl);
 
       const label = document.getElementById('profile-photo-label');
       label.textContent = 'Saving...';
       try {
         const extMap = { 'image/jpeg': 'jpg', 'image/png': 'png', 'image/webp': 'webp', 'image/gif': 'gif' };
         const ext = extMap[file.type] || 'jpg';
-        const filePath = currentUser.id + '/avatar-' + Date.now() + '.' + ext;
+        const path = currentUser.id + '/avatar-' + Date.now() + '.' + ext;
 
-        const { error: uploadErr } = await sb.storage
+        const { error: upErr } = await sb.storage
           .from('avatars')
-          .upload(filePath, file, { upsert: true, contentType: file.type });
+          .upload(path, file, { upsert: true, contentType: file.type });
 
-        if (uploadErr) {
-          showToast('Photo upload failed: ' + uploadErr.message, 'error', 'global-toast');
+        if (upErr) {
+          applyAvatar(studentProfile.photo_url);
+          showToast('Photo upload failed: ' + upErr.message, 'error', 'global-toast');
           return;
         }
 
-        const { data: urlData } = sb.storage.from('avatars').getPublicUrl(filePath);
-        const publicUrl = urlData ? urlData.publicUrl : null;
-        if (!publicUrl) {
-          showToast('Photo URL generate nahi hua.', 'error', 'global-toast');
+        const { data: pubData } = sb.storage.from('avatars').getPublicUrl(path);
+        const finalUrl = pubData ? (pubData.publicUrl + '?t=' + Date.now()) : null;
+        if (!finalUrl) return;
+
+        const { error: dbErr } = await sb
+          .from('profiles')
+          .update({ photo_url: finalUrl })
+          .eq('id', currentUser.id);
+
+        if (dbErr) {
+          showToast('Photo profile mein save nahi hui: ' + dbErr.message, 'error', 'global-toast');
           return;
         }
 
-        const { error: updateErr } = await sb.from('profiles').update({ photo_url: publicUrl }).eq('id', currentUser.id);
-        if (updateErr) {
-          showToast('Photo save nahi hui: ' + updateErr.message, 'error', 'global-toast');
-          return;
-        }
-
-        currentProfile.photo_url = publicUrl;
-        applyAvatar(publicUrl);
-        showToast('Profile photo update ho gayi!', 'success', 'global-toast');
+        studentProfile.photo_url = finalUrl;
+        applyAvatar(finalUrl);
+        showToast('Profile photo save ho gayi!', 'success', 'global-toast');
       } finally {
         input.value = '';
         label.textContent = 'Photo';
       }
     }
+    // ==================== DOCUMENTS VAULT ====================
+    function toggleDocUploadBox() {
+      const box = document.getElementById('st-upload-box');
+      box.hidden = !box.hidden;
+    }
 
-    async function loadDocs() {
+    function normalizeFolder(folder) {
+      const f = String(folder || '').trim().toLowerCase();
+      if (f.includes('cert')) return 'Certificates';
+      if (f.includes('time')) return 'Time Table';
+      return 'Important Docs';
+    }
+
+    async function loadStudentDocs() {
       const { data, error } = await sb
         .from('documents')
         .select('*')
@@ -468,41 +523,45 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         .order('created_at', { ascending: false });
 
       if (error) {
-        showToast('Documents load nahi hue: ' + error.message, 'error');
+        showToast('Documents load failed: ' + error.message, 'error', 'doc-toast');
         return;
       }
 
-      docsCache = data || [];
-      updateDocCounts();
-      renderDocsList();
-      updatePlacementDocStatus();
+      const rows = data || [];
+      allDocsCache = rows.filter(d => d.doc_type !== 'marksheet' && d.doc_type !== 'resume');
+
+      latestMarksheet = rows.find(d => d.doc_type === 'marksheet' && !d.is_binned) || null;
+      latestResume = rows.find(d => d.doc_type === 'resume' && !d.is_binned) || null;
+
+      updateSpecialDocsUI();
+      updateDocCountsAndPills();
+      renderStudentDocs();
     }
 
-    function updateDocCounts() {
-      const activeCount = docsCache.filter(d => !d.is_binned).length;
-      const binCount = docsCache.filter(d => d.is_binned).length;
-      document.getElementById('pill-all').textContent = 'All (' + activeCount + ')';
-      document.getElementById('pill-bin').textContent = 'Bin (' + binCount + ')';
-    }
+    function updateDocCountsAndPills() {
+      const activeCount = allDocsCache.filter(d => !d.is_binned).length;
+      const binCount = allDocsCache.filter(d => d.is_binned).length;
 
-    function filterDocs(cat, btn) {
-      currentCatFilter = cat;
-      document.querySelectorAll('.st-cat-pill').forEach(p => {
-        p.className = 'st-cat-pill shrink-0 px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-label-sm';
+      document.getElementById('pill-ALL').textContent = 'All (' + activeCount + ')';
+      document.getElementById('pill-BIN').textContent = 'Bin (' + binCount + ')';
+
+      document.querySelectorAll('.doc-pill').forEach(btn => {
+        const isSelected = btn.id === 'pill-' + currentDocFilter;
+        btn.className = isSelected
+          ? 'doc-pill shrink-0 px-gutter-md py-1.5 rounded-full bg-light-primary text-light-on-primary font-body text-label-sm'
+          : 'doc-pill shrink-0 px-gutter-md py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-label-sm';
       });
-      btn.className = 'st-cat-pill shrink-0 px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-body text-label-sm';
-      renderDocsList();
     }
 
-    function docIconName(doc) {
-      if (doc.doc_type === 'resume') return 'badge';
-      if (doc.folder === 'Certificate') return 'workspace_premium';
-      if (doc.folder === 'Time Table') return 'calendar_month';
-      return 'description';
+    function filterStudentDocs(filter) {
+      currentDocFilter = filter;
+      closeDocEditBox();
+      updateDocCountsAndPills();
+      renderStudentDocs();
     }
 
-    function createActionBtn(label, iconName, className, onClick) {
-      const btn = makeEl('button', className);
+    function createActionBtn(label, iconName, cls, onClick) {
+      const btn = makeEl('button', cls);
       btn.type = 'button';
       const icon = makeEl('span', 'material-symbols-outlined text-[14px]', iconName);
       icon.setAttribute('aria-hidden', 'true');
@@ -511,61 +570,68 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       return btn;
     }
 
-    function renderDocsList() {
-      const list = document.getElementById('docs-list');
+    function renderStudentDocs() {
+      const list = document.getElementById('st-docs-list');
       list.replaceChildren();
 
-      const filtered = docsCache.filter(d => {
-        if (currentCatFilter === 'Bin') return d.is_binned;
-        if (currentCatFilter === 'all') return !d.is_binned;
-        return !d.is_binned && d.folder === currentCatFilter;
+      const filtered = allDocsCache.filter(d => {
+        if (currentDocFilter === 'BIN') return Boolean(d.is_binned);
+        if (d.is_binned) return false;
+        if (currentDocFilter === 'ALL') return true;
+        return normalizeFolder(d.folder) === currentDocFilter;
       });
 
       if (filtered.length === 0) {
-        const emptyMsg = currentCatFilter === 'Bin'
-          ? 'Bin khaali hai.'
-          : 'Is category mein abhi koi document nahi hai.';
+        const emptyMsg = currentDocFilter === 'BIN'
+          ? 'Bin khali hai.'
+          : 'Is folder mein abhi koi document nahi hai. Upar "Upload Doc" se upload karein.';
         list.appendChild(makeEl('p', 'col-span-full p-gutter-md rounded-lg bg-light-surface-container-low border border-light-outline-variant font-body text-body-sm text-light-on-surface-variant text-center', emptyMsg));
         return;
       }
 
       filtered.forEach(doc => {
+        const folderLabel = normalizeFolder(doc.folder);
         const card = makeEl('article', 'p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant shadow-sm flex flex-col gap-gutter-sm');
 
         const top = makeEl('div', 'flex items-start justify-between gap-gutter-sm');
-        const infoWrap = makeEl('div', 'flex items-start gap-gutter-sm min-w-0');
-        const iconBoxCls = doc.folder === 'Time Table'
-          ? 'w-10 h-10 rounded bg-light-surface-variant text-light-primary flex items-center justify-center shrink-0'
-          : 'w-10 h-10 rounded bg-light-gold-container text-light-on-gold-container flex items-center justify-center shrink-0';
-        const iconBox = makeEl('div', iconBoxCls);
-        const icon = makeEl('span', 'material-symbols-outlined text-[20px]', docIconName(doc));
+        const left = makeEl('div', 'flex items-start gap-gutter-sm min-w-0');
+        const iconWrap = makeEl('div', 'w-10 h-10 rounded bg-light-gold-container text-light-on-gold-container flex items-center justify-center shrink-0');
+        const iconName = folderLabel === 'Certificates' ? 'workspace_premium' : (folderLabel === 'Time Table' ? 'calendar_month' : 'description');
+        const icon = makeEl('span', 'material-symbols-outlined text-[20px]', iconName);
         icon.setAttribute('aria-hidden', 'true');
-        iconBox.appendChild(icon);
+        iconWrap.appendChild(icon);
 
-        const textWrap = makeEl('div', 'flex flex-col min-w-0');
-        textWrap.appendChild(makeEl('h3', 'font-title text-title-md text-light-on-surface truncate', doc.title));
-        textWrap.appendChild(makeEl('span', 'font-mono text-body-sm text-light-on-surface-variant tabular-nums', formatDate(doc.created_at) + ' • ' + formatSize(doc.file_size)));
-        infoWrap.append(iconBox, textWrap);
+        const info = makeEl('div', 'flex flex-col min-w-0');
+        info.append(
+          makeEl('h3', 'font-title text-title-md text-light-on-surface truncate', doc.title),
+          makeEl('span', 'font-mono text-body-sm text-light-on-surface-variant', formatDate(doc.created_at) + ' • ' + formatSize(doc.file_size))
+        );
+        left.append(iconWrap, info);
 
-        const badgeLabel = doc.is_binned ? 'Bin' : (doc.doc_type === 'resume' ? 'Resume' : doc.folder);
-        top.append(infoWrap, makeEl('span', 'shrink-0 px-gutter-sm py-0.5 rounded-full bg-light-surface-container text-light-on-surface-variant font-body text-label-sm', badgeLabel));
+        const badgeText = doc.is_binned ? 'In Bin' : folderLabel;
+        const badgeCls = doc.is_binned
+          ? 'shrink-0 px-gutter-sm py-0.5 rounded-full bg-light-warning-container text-light-on-warning-container font-body text-label-sm'
+          : 'shrink-0 px-gutter-sm py-0.5 rounded-full bg-light-surface-container text-light-on-surface-variant font-body text-label-sm';
+        top.append(left, makeEl('span', badgeCls, badgeText));
 
         const footer = makeEl('footer', 'flex flex-wrap items-center gap-gutter-xs pt-gutter-xs border-t border-light-outline-variant');
         const neutralCls = 'px-gutter-sm py-1 rounded bg-light-surface-container-low text-light-on-surface font-body text-label-sm inline-flex items-center gap-1';
 
-        footer.appendChild(createActionBtn('Open', 'open_in_new', neutralCls, () => openDoc(doc)));
+        footer.appendChild(createActionBtn('View', 'visibility', 'px-gutter-sm py-1 rounded bg-light-primary text-light-on-primary font-body text-label-sm inline-flex items-center gap-1', () => viewDoc(doc, 'documents')));
 
         if (doc.is_binned) {
-          footer.appendChild(createActionBtn('Restore', 'restore_from_trash', 'px-gutter-sm py-1 rounded bg-light-success-container text-light-on-success-container font-body text-label-sm inline-flex items-center gap-1', () => docAction(doc, 'restore')));
-          footer.appendChild(createActionBtn('Delete', 'delete_forever', 'px-gutter-sm py-1 rounded bg-light-error-container text-light-on-error-container font-body text-label-sm inline-flex items-center gap-1', () => docAction(doc, 'delete')));
+          footer.append(
+            createActionBtn('Restore', 'restore_from_trash', 'px-gutter-sm py-1 rounded bg-light-success-container text-light-on-success-container font-body text-label-sm inline-flex items-center gap-1', () => toggleBinDoc(doc, false)),
+            createActionBtn('Delete Forever', 'delete_forever', 'px-gutter-sm py-1 rounded bg-light-error-container text-light-on-error-container font-body text-label-sm inline-flex items-center gap-1', () => deleteDocPermanently(doc))
+          );
         } else {
-          if (doc.doc_type !== 'resume') {
-            footer.appendChild(createActionBtn('Move', 'drive_file_move', neutralCls, () => docAction(doc, 'move')));
-          }
-          footer.appendChild(createActionBtn('Copy', 'content_copy', neutralCls, () => docAction(doc, 'copy')));
-          footer.appendChild(createActionBtn('Rename', 'edit', neutralCls, () => docAction(doc, 'rename')));
-          footer.appendChild(createActionBtn('Bin', 'delete_outline', 'px-gutter-sm py-1 rounded bg-light-warning-container text-light-on-warning-container font-body text-label-sm inline-flex items-center gap-1', () => docAction(doc, 'bin')));
-          footer.appendChild(createActionBtn('Delete', 'delete_forever', 'px-gutter-sm py-1 rounded bg-light-error-container text-light-on-error-container font-body text-label-sm inline-flex items-center gap-1', () => docAction(doc, 'delete')));
+          footer.append(
+            createActionBtn('Move', 'drive_file_move', neutralCls, () => openDocEditBox(doc, 'move')),
+            createActionBtn('Copy', 'content_copy', neutralCls, () => copyDoc(doc)),
+            createActionBtn('Rename', 'edit', neutralCls, () => openDocEditBox(doc, 'rename')),
+            createActionBtn('Bin', 'delete_outline', 'px-gutter-sm py-1 rounded bg-light-warning-container text-light-on-warning-container font-body text-label-sm inline-flex items-center gap-1', () => toggleBinDoc(doc, true)),
+            createActionBtn('Delete', 'delete_forever', 'px-gutter-sm py-1 rounded bg-light-error-container text-light-on-error-container font-body text-label-sm inline-flex items-center gap-1', () => deleteDocPermanently(doc))
+          );
         }
 
         card.append(top, footer);
@@ -573,183 +639,243 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       });
     }
 
-    async function openDoc(doc) {
-      const bucket = bucketForDocType(doc.doc_type);
-      const { data, error } = await sb.storage.from(bucket).createSignedUrl(doc.storage_path, 300);
-      if (error || !data || !data.signedUrl) {
-        showToast('File open nahi ho paayi: ' + (error ? error.message : 'Unknown error'), 'error');
-        return;
-      }
-      window.open(data.signedUrl, '_blank', 'noopener,noreferrer');
-    }
-
-    async function addStudentDoc(input) {
+    async function uploadStudentDoc(input) {
       const file = input.files && input.files[0];
       if (!file) return;
       if (file.size > MAX_DOC_BYTES) {
         input.value = '';
-        showToast('File size 10 MB se kam hona chahiye.', 'error', 'st-upload-status');
+        showToast('File 10 MB se kam honi chahiye.', 'error', 'doc-toast');
         return;
       }
 
-      const folder = document.getElementById('st-upload-cat').value;
-      const docType = folder === 'Marksheet' ? 'marksheet' : 'document';
-      const bucket = bucketForDocType(docType);
+      const folder = document.getElementById('st-upload-folder').value;
+      const customTitle = document.getElementById('st-upload-title').value.trim();
+      const docTitle = customTitle || file.name;
       const path = currentUser.id + '/' + Date.now() + '-' + safeFileName(file.name);
 
-      showToast('Uploading...', 'info', 'st-upload-status');
+      showToast('Uploading ' + docTitle + '...', 'info', 'doc-toast');
       try {
         const { error: upErr } = await sb.storage
-          .from(bucket)
+          .from('documents')
           .upload(path, file, { upsert: false, contentType: file.type || 'application/octet-stream' });
 
         if (upErr) {
-          showToast('Upload failed: ' + upErr.message, 'error', 'st-upload-status');
+          showToast('Upload failed: ' + upErr.message, 'error', 'doc-toast');
           return;
         }
 
         const { error: dbErr } = await sb.from('documents').insert({
           owner_id: currentUser.id,
-          title: file.name,
+          title: docTitle,
           folder: folder,
-          doc_type: docType,
-                    storage_path: path,
+          doc_type: 'document',
+          storage_path: path,
           mime_type: file.type || null,
           file_size: file.size,
           is_binned: false
         });
 
         if (dbErr) {
-          await sb.storage.from(bucket).remove([path]);
-          showToast('Record save nahi hua: ' + dbErr.message, 'error', 'st-upload-status');
+          await sb.storage.from('documents').remove([path]);
+          showToast('Save failed: ' + dbErr.message, 'error', 'doc-toast');
           return;
         }
 
-        document.getElementById('upload-box').hidden = true;
-        showToast('Uploaded ' + file.name + ' to ' + folder + '.', 'success');
-        await loadDocs();
+        document.getElementById('st-upload-title').value = '';
+        document.getElementById('st-upload-box').hidden = true;
+        showToast('Uploaded "' + docTitle + '" to ' + folder + '.', 'success', 'doc-toast');
+        await loadStudentDocs();
       } finally {
         input.value = '';
       }
     }
 
-    async function docAction(doc, action) {
-      if (action === 'bin' || action === 'restore') {
-        const isBinning = action === 'bin';
-        const { error } = await sb.from('documents').update({ is_binned: isBinning }).eq('id', doc.id);
-        if (error) {
-          showToast('Update failed: ' + error.message, 'error');
-          return;
-        }
-        showToast(isBinning ? 'Moved to Bin. Open Bin filter to view or restore.' : 'Document restored.', 'success');
-        await loadDocs();
+    async function viewDoc(doc, bucket) {
+      const { data, error } = await sb.storage.from(bucket).createSignedUrl(doc.storage_path, 300);
+      if (error || !data || !data.signedUrl) {
+        showToast('Document open nahi ho paaya: ' + (error ? error.message : 'URL missing'), 'error', 'doc-toast');
         return;
       }
 
-      if (action === 'rename') {
-        const newName = window.prompt('Naya document naam enter karein:', doc.title);
-        if (!newName || !newName.trim() || newName.trim() === doc.title) return;
-        const { error } = await sb.from('documents').update({ title: newName.trim() }).eq('id', doc.id);
-        if (error) {
-          showToast('Rename failed: ' + error.message, 'error');
-          return;
+      const viewer = document.getElementById('doc-viewer-box');
+      const content = document.getElementById('doc-viewer-content');
+      document.getElementById('doc-viewer-title').textContent = doc.title;
+      document.getElementById('doc-viewer-open-link').href = data.signedUrl;
+      content.replaceChildren();
+
+      const mime = String(doc.mime_type || '').toLowerCase();
+      const lowerPath = String(doc.storage_path || '').toLowerCase();
+      if (mime.startsWith('image/') || /\.(png|jpg|jpeg|webp|gif)$/.test(lowerPath)) {
+        const img = makeEl('img', 'w-full max-h-[420px] object-contain mx-auto');
+        img.src = data.signedUrl;
+        img.alt = doc.title;
+        content.appendChild(img);
+      } else if (mime.includes('pdf') || lowerPath.endsWith('.pdf')) {
+        const frame = makeEl('iframe', 'w-full h-[420px] border-0');
+        frame.src = data.signedUrl;
+        frame.title = doc.title;
+        content.appendChild(frame);
+      } else {
+        content.appendChild(makeEl('p', 'p-gutter-md font-body text-body-sm text-light-on-surface-variant text-center', 'Preview available nahi hai — upar "Open Full" button par click karke download/view karein.'));
+      }
+
+      viewer.hidden = false;
+      viewer.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+
+    function openDocEditBox(doc, mode) {
+      editingDoc = doc;
+      editingMode = mode;
+      const box = document.getElementById('doc-edit-box');
+      const heading = document.getElementById('doc-edit-heading');
+      const renameInput = document.getElementById('doc-rename-input');
+      const moveSelect = document.getElementById('doc-move-select');
+
+      if (mode === 'rename') {
+        heading.textContent = 'Rename Document';
+        renameInput.hidden = false;
+        moveSelect.hidden = true;
+        renameInput.value = doc.title;
+      } else {
+        heading.textContent = 'Move "' + doc.title + '" to Folder';
+        renameInput.hidden = true;
+        moveSelect.hidden = false;
+        moveSelect.value = normalizeFolder(doc.folder);
+      }
+
+      box.hidden = false;
+      box.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+
+    function closeDocEditBox() {
+      editingDoc = null;
+      editingMode = null;
+      document.getElementById('doc-edit-box').hidden = true;
+    }
+
+    async function saveDocEdit() {
+      if (!editingDoc || !editingMode) return;
+      const btn = document.getElementById('doc-edit-save-btn');
+      btn.disabled = true;
+
+      try {
+        if (editingMode === 'rename') {
+          const newTitle = document.getElementById('doc-rename-input').value.trim();
+          if (!newTitle) {
+            showToast('Naya naam khali nahi ho sakta.', 'error', 'doc-toast');
+            return;
+          }
+          const { error } = await sb.from('documents').update({ title: newTitle }).eq('id', editingDoc.id);
+          if (error) {
+            showToast('Rename failed: ' + error.message, 'error', 'doc-toast');
+            return;
+          }
+          showToast('Document renamed to "' + newTitle + '".', 'success', 'doc-toast');
+        } else if (editingMode === 'move') {
+          const newFolder = document.getElementById('doc-move-select').value;
+          const { error } = await sb.from('documents').update({ folder: newFolder }).eq('id', editingDoc.id);
+          if (error) {
+            showToast('Move failed: ' + error.message, 'error', 'doc-toast');
+            return;
+          }
+          showToast('Moved to ' + newFolder + '.', 'success', 'doc-toast');
         }
-        showToast('Document renamed.', 'success');
-        await loadDocs();
+
+        closeDocEditBox();
+        await loadStudentDocs();
+      } finally {
+        btn.disabled = false;
+      }
+    }
+
+    async function copyDoc(doc) {
+      const { error } = await sb.from('documents').insert({
+        owner_id: currentUser.id,
+        title: 'Copy of ' + doc.title,
+        folder: normalizeFolder(doc.folder),
+        doc_type: 'document',
+        storage_path: doc.storage_path,
+        mime_type: doc.mime_type,
+        file_size: doc.file_size,
+        is_binned: false
+      });
+      if (error) {
+        showToast('Copy failed: ' + error.message, 'error', 'doc-toast');
         return;
       }
+      showToast('Document copied.', 'success', 'doc-toast');
+      await loadStudentDocs();
+    }
 
-      if (action === 'move') {
-        const choice = window.prompt('Move to folder (' + VALID_FOLDERS.join(' / ') + '):', doc.folder);
-        if (!choice) return;
-        const matched = VALID_FOLDERS.find(f => f.toLowerCase() === choice.trim().toLowerCase());
-        if (!matched) {
-          showToast('Invalid folder. Sirf inmein se chunein: ' + VALID_FOLDERS.join(', '), 'error');
-          return;
-        }
-        const { error } = await sb.from('documents').update({ folder: matched }).eq('id', doc.id);
-        if (error) {
-          showToast('Move failed: ' + error.message, 'error');
-          return;
-        }
-        showToast('Moved to ' + matched + '.', 'success');
-        await loadDocs();
+    async function toggleBinDoc(doc, moveToBin) {
+      const { error } = await sb.from('documents').update({ is_binned: moveToBin }).eq('id', doc.id);
+      if (error) {
+        showToast('Action failed: ' + error.message, 'error', 'doc-toast');
         return;
       }
+      showToast(moveToBin ? ('"' + doc.title + '" Bin mein bhej diya gaya.') : ('"' + doc.title + '" wapas restore ho gaya!'), 'success', 'doc-toast');
+      await loadStudentDocs();
+    }
 
-      if (action === 'copy') {
-        const { error } = await sb.from('documents').insert({
-          owner_id: currentUser.id,
-          title: 'Copy of ' + doc.title,
-          folder: doc.folder,
-          doc_type: doc.doc_type,
-          storage_path: doc.storage_path,
-          mime_type: doc.mime_type,
-          file_size: doc.file_size,
-          is_binned: false
-        });
-        if (error) {
-          showToast('Copy failed: ' + error.message, 'error');
-          return;
-        }
-        showToast('Duplicate copy vault mein add ho gayi.', 'success');
-        await loadDocs();
+    async function deleteDocPermanently(doc) {
+      if (!window.confirm('"' + doc.title + '" ko permanently delete karna hai?')) return;
+      const { error } = await sb.from('documents').delete().eq('id', doc.id);
+      if (error) {
+        showToast('Delete failed: ' + error.message, 'error', 'doc-toast');
         return;
       }
+      const stillReferenced = allDocsCache.some(other => other.id !== doc.id && other.storage_path === doc.storage_path);
+      if (!stillReferenced) {
+        await sb.storage.from('documents').remove([doc.storage_path]);
+      }
+      showToast('Document permanently delete ho gaya.', 'success', 'doc-toast');
+      await loadStudentDocs();
+    }
+    // ==================== PLACEMENT ELIGIBILITY FLOW ====================
+    function updateSpecialDocsUI() {
+      const msStatus = document.getElementById('marksheet-status');
+      const msView = document.getElementById('view-marksheet-btn');
+      const msBtnText = document.getElementById('marksheet-btn-text');
+      if (latestMarksheet) {
+        msStatus.textContent = '✓ ' + latestMarksheet.title + ' (' + formatSize(latestMarksheet.file_size) + ')';
+        msStatus.className = 'font-body text-body-sm text-light-success truncate';
+        msView.hidden = false;
+        msBtnText.textContent = 'Replace';
+      } else {
+        msStatus.textContent = 'Not uploaded yet';
+        msStatus.className = 'font-body text-body-sm text-light-on-surface-variant truncate';
+        msView.hidden = true;
+        msBtnText.textContent = 'Upload';
+      }
 
-      if (action === 'delete') {
-        if (!window.confirm('"' + doc.title + '" ko permanently delete karna hai?')) return;
-        const { error: delErr } = await sb.from('documents').delete().eq('id', doc.id);
-        if (delErr) {
-          showToast('Delete failed: ' + delErr.message, 'error');
-          return;
-        }
-        const targetBucket = bucketForDocType(doc.doc_type);
-        const stillUsed = docsCache.some(other =>
-          other.id !== doc.id &&
-          other.storage_path === doc.storage_path &&
-          bucketForDocType(other.doc_type) === targetBucket
-        );
-        if (!stillUsed) {
-          await sb.storage.from(targetBucket).remove([doc.storage_path]);
-        }
-        showToast('Document permanently deleted.', 'success');
-        await loadDocs();
+      const rsStatus = document.getElementById('resume-status');
+      const rsView = document.getElementById('view-resume-btn');
+      const rsBtnText = document.getElementById('resume-btn-text');
+      if (latestResume) {
+        rsStatus.textContent = '✓ ' + latestResume.title + ' (' + formatSize(latestResume.file_size) + ')';
+        rsStatus.className = 'font-body text-body-sm text-light-success truncate';
+        rsView.hidden = false;
+        rsBtnText.textContent = 'Replace';
+      } else {
+        rsStatus.textContent = 'Not uploaded yet';
+        rsStatus.className = 'font-body text-body-sm text-light-on-surface-variant truncate';
+        rsView.hidden = true;
+        rsBtnText.textContent = 'Upload';
       }
     }
 
-    function getLatestSpecialDoc(docType) {
-      return docsCache.find(d => d.doc_type === docType && !d.is_binned) || null;
-    }
-
-    function updatePlacementDocStatus() {
-      const ms = getLatestSpecialDoc('marksheet');
-      const rs = getLatestSpecialDoc('resume');
-
-      document.getElementById('marksheet-status').textContent = ms ? ms.title : 'Not uploaded';
-      document.getElementById('marksheet-view-btn').hidden = !ms;
-
-      document.getElementById('resume-status').textContent = rs ? rs.title : 'Not uploaded';
-      document.getElementById('resume-view-btn').hidden = !rs;
-    }
-
-    async function openLatestSpecialDoc(docType) {
-      const doc = getLatestSpecialDoc(docType);
-      if (doc) await openDoc(doc);
-    }
-
-    async function uploadPlacementDoc(input, docType) {
+    async function uploadSpecialDoc(input, docType) {
       const file = input.files && input.files[0];
       if (!file) return;
       if (file.size > MAX_DOC_BYTES) {
         input.value = '';
-        showToast('File size 10 MB se kam hona chahiye.', 'error', 'cgpa-status');
+        showToast('File 10 MB se kam honi chahiye.', 'error', 'pl-toast');
         return;
       }
 
-      const bucket = bucketForDocType(docType);
-      const path = currentUser.id + '/' + Date.now() + '-' + safeFileName(file.name);
-      showToast('Uploading ' + docType + '...', 'info', 'cgpa-status');
+      const bucket = docType === 'marksheet' ? 'marksheets' : 'resumes';
+      const path = currentUser.id + '/' + docType + '-' + Date.now() + '-' + safeFileName(file.name);
+      showToast('Uploading ' + docType + '...', 'info', 'pl-toast');
 
       try {
         const { error: upErr } = await sb.storage
@@ -757,7 +883,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           .upload(path, file, { upsert: false, contentType: file.type || 'application/octet-stream' });
 
         if (upErr) {
-          showToast('Upload failed: ' + upErr.message, 'error', 'cgpa-status');
+          showToast('Upload failed: ' + upErr.message, 'error', 'pl-toast');
           return;
         }
 
@@ -774,72 +900,309 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
         if (dbErr) {
           await sb.storage.from(bucket).remove([path]);
-          showToast('Save failed: ' + dbErr.message, 'error', 'cgpa-status');
+          showToast('Save failed: ' + dbErr.message, 'error', 'pl-toast');
           return;
         }
 
-        showToast((docType === 'resume' ? 'Resume' : 'Marksheet') + ' uploaded!', 'success', 'cgpa-status');
-        await loadDocs();
+        showToast((docType === 'marksheet' ? 'Marksheet' : 'Resume') + ' upload ho gaya! Ab Check Eligibility par click karein.', 'success', 'pl-toast');
+        await loadStudentDocs();
       } finally {
         input.value = '';
       }
     }
 
-    async function loadNotices() {
-      const list = document.getElementById('notices-list');
-      const { data, error } = await sb
-        .from('notices')
-        .select('*')
-        .order('created_at', { ascending: false });
+    async function viewSpecialDoc(docType) {
+      const doc = docType === 'marksheet' ? latestMarksheet : latestResume;
+      if (!doc) return;
+      const bucket = docType === 'marksheet' ? 'marksheets' : 'resumes';
+      const { data, error } = await sb.storage.from(bucket).createSignedUrl(doc.storage_path, 300);
+      if (error || !data || !data.signedUrl) {
+        showToast('File open nahi ho paayi.', 'error', 'pl-toast');
+        return;
+      }
+      window.open(data.signedUrl, '_blank', 'noopener,noreferrer');
+    }
 
-      if (error) {
-        list.replaceChildren(makeEl('p', 'font-body text-body-sm text-light-error', 'Notices load failed: ' + error.message));
+    async function loadPlacementData() {
+      const [{ data: drives }, { data: apps }, { data: msgs }] = await Promise.all([
+        sb.from('drives').select('*').eq('status', 'active').order('created_at', { ascending: false }),
+        sb.from('applications').select('*').eq('student_id', currentUser.id),
+        sb.from('messages').select('*').eq('recipient_id', currentUser.id).order('created_at', { ascending: false }).limit(20)
+      ]);
+
+      drivesCache = drives || [];
+      appsByDriveId = {};
+      (apps || []).forEach(a => { appsByDriveId[a.drive_id] = a; });
+
+      const shortlistedApps = (apps || []).filter(a => a.status === 'shortlisted' || a.status === 'selected');
+      const banner = document.getElementById('shortlisted-banner');
+      if (shortlistedApps.length > 0) {
+        const names = shortlistedApps.map(a => {
+          const d = drivesCache.find(x => x.id === a.drive_id);
+          return d ? d.company_name : 'Campus Drive';
+        });
+        document.getElementById('shortlisted-banner-text').textContent = 'Shortlisted for: ' + names.join(', ');
+        banner.hidden = false;
+      } else {
+        banner.hidden = true;
+      }
+
+      renderPlacementMessages(msgs || []);
+      if (eligibilityChecked) renderEligibilityResults();
+    }
+
+    async function checkPlacementEligibility() {
+      const cgpaRaw = document.getElementById('pl-cgpa-input').value.trim();
+      const skills = document.getElementById('pl-skills-input').value.trim();
+      const cgpa = Number(cgpaRaw);
+
+      if (!cgpaRaw || Number.isNaN(cgpa) || cgpa <= 0 || cgpa > 10) {
+        showToast('Pehle apna sahi CGPA (0.1 se 10.0 ke beech) enter karein.', 'error', 'pl-toast');
+        return;
+      }
+      if (!latestMarksheet) {
+        showToast('Eligibility check karne se pehle apni Latest Marksheet upload karein.', 'error', 'pl-toast');
+        return;
+      }
+      if (!latestResume) {
+        showToast('Eligibility check karne se pehle apna Updated Resume upload karein.', 'error', 'pl-toast');
         return;
       }
 
-      const mySec = (currentProfile.section || '').toUpperCase();
-      const relevant = (data || []).filter(n => {
-        if (!n.target_section) return true;
-        const ts = n.target_section.toUpperCase();
-        return ts === 'ALL' || ts === mySec;
+      const btn = document.getElementById('check-elig-btn');
+      btn.disabled = true;
+      try {
+        const { error } = await sb
+          .from('profiles')
+          .update({ cgpa: cgpa, skills: skills || null })
+          .eq('id', currentUser.id);
+
+        if (error) {
+          showToast('CGPA save failed: ' + error.message, 'error', 'pl-toast');
+          return;
+        }
+
+        studentProfile.cgpa = cgpa;
+        studentProfile.skills = skills || null;
+        eligibilityChecked = true;
+        await loadPlacementData();
+        renderEligibilityResults();
+
+        const sec = document.getElementById('eligibility-results-section');
+        sec.hidden = false;
+        showToast('Eligibility check complete! Niche eligible companies dekhein.', 'success', 'pl-toast');
+        sec.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      } finally {
+        btn.disabled = false;
+      }
+    }
+
+    function evaluateDrive(drive) {
+      const myCgpa = Number(studentProfile.cgpa || 0);
+      const minCgpa = Number(drive.min_cgpa || 0);
+      const myBranch = String(studentProfile.branch || '').trim().toUpperCase();
+      const allowed = Array.isArray(drive.eligible_branches)
+        ? drive.eligible_branches.map(b => String(b).trim().toUpperCase()).filter(Boolean)
+        : [];
+
+      const reasons = [];
+      if (minCgpa > 0 && myCgpa < minCgpa) {
+        reasons.push('Min CGPA ' + minCgpa.toFixed(2) + ' required (Aapka ' + myCgpa.toFixed(2) + ')');
+      }
+      if (allowed.length > 0 && !allowed.includes('ALL') && !allowed.includes(myBranch)) {
+        reasons.push('Sirf ' + allowed.join(', ') + ' branches ke liye');
+      }
+      return { eligible: reasons.length === 0, reason: reasons.join(' • ') };
+    }
+
+    function renderEligibilityResults() {
+      const eligList = document.getElementById('eligible-drives-list');
+      const ineligList = document.getElementById('ineligible-drives-list');
+      eligList.replaceChildren();
+      ineligList.replaceChildren();
+
+      const eligibleDrives = [];
+      const ineligibleDrives = [];
+
+      drivesCache.forEach(d => {
+        const check = evaluateDrive(d);
+        if (check.eligible) eligibleDrives.push(d);
+        else ineligibleDrives.push({ drive: d, reason: check.reason });
       });
 
+      document.getElementById('eligibility-summary-bar').textContent =
+        'Total Active Companies: ' + drivesCache.length + ' • Aap ' + eligibleDrives.length + ' companies ke liye Eligible hain!';
+
+      if (eligibleDrives.length === 0) {
+        eligList.appendChild(makeEl('p', 'col-span-full p-gutter-md rounded-lg bg-light-surface-container-low border border-light-outline-variant font-body text-body-sm text-light-on-surface-variant', 'Abhi aapke CGPA/Branch ke hisaab se koi active company eligible nahi mili.'));
+      } else {
+        eligibleDrives.forEach(d => {
+          const app = appsByDriveId[d.id] || null;
+          const card = makeEl('article', 'p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-success shadow-sm flex flex-col gap-gutter-xs');
+          const top = makeEl('div', 'flex items-start justify-between gap-2');
+          top.append(
+            makeEl('h4', 'font-title text-title-md text-light-on-surface', d.company_name),
+            makeEl('span', 'shrink-0 px-gutter-sm py-0.5 rounded-full bg-light-success-container text-light-on-success-container font-body text-label-sm', 'Eligible ✓')
+          );
+
+          const branchesText = Array.isArray(d.eligible_branches) && d.eligible_branches.length ? d.eligible_branches.join(', ') : 'ALL';
+          card.append(
+            top,
+            makeEl('span', 'font-body text-body-sm text-light-primary', (d.role_title || 'Campus Role') + (d.package_lpa ? (' • ' + d.package_lpa) : '')),
+            makeEl('span', 'font-mono text-body-sm text-light-on-surface-variant', 'Min CGPA: ' + Number(d.min_cgpa || 0).toFixed(2) + ' • Branches: ' + branchesText)
+          );
+          if (d.description) {
+            card.appendChild(makeEl('p', 'font-body text-body-sm text-light-on-surface-variant', d.description));
+          }
+
+          const btn = makeEl(
+            'button',
+            app
+              ? 'mt-1 min-h-10 rounded bg-light-success-container text-light-on-success-container font-body text-label-sm'
+              : 'mt-1 min-h-10 rounded bg-light-primary text-light-on-primary font-body text-label-sm disabled:opacity-60',
+            app ? (app.status === 'shortlisted' ? 'Shortlisted ✓' : 'Applied ✓') : 'Apply Now'
+          );
+          btn.type = 'button';
+          btn.disabled = Boolean(app);
+          if (!app) btn.addEventListener('click', () => applyToDrive(d, btn));
+          card.appendChild(btn);
+          eligList.appendChild(card);
+        });
+      }
+
+      if (ineligibleDrives.length === 0) {
+        ineligList.appendChild(makeEl('p', 'col-span-full font-body text-body-sm text-light-on-surface-variant', 'Koi aur company pending nahi hai.'));
+      } else {
+        ineligibleDrives.forEach(item => {
+          const d = item.drive;
+          const card = makeEl('article', 'p-gutter-md rounded-lg bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-xs opacity-85');
+          const top = makeEl('div', 'flex items-start justify-between gap-2');
+          top.append(
+            makeEl('h4', 'font-title text-title-md text-light-on-surface', d.company_name),
+            makeEl('span', 'shrink-0 px-gutter-sm py-0.5 rounded-full bg-light-error-container text-light-on-error-container font-body text-label-sm', 'Not Eligible')
+          );
+          card.append(
+            top,
+            makeEl('span', 'font-body text-body-sm text-light-on-surface-variant', (d.role_title || 'Campus Role') + (d.package_lpa ? (' • ' + d.package_lpa) : '')),
+            makeEl('span', 'font-body text-body-sm text-light-error', item.reason)
+          );
+          ineligList.appendChild(card);
+        });
+      }
+    }
+
+    async function applyToDrive(drive, btn) {
+      btn.disabled = true;
+      const { data, error } = await sb
+        .from('applications')
+        .insert({
+          drive_id: drive.id,
+          student_id: currentUser.id,
+          resume_doc_id: latestResume ? latestResume.id : null,
+          status: 'applied'
+        })
+        .select()
+        .single();
+
+      if (error) {
+        btn.disabled = false;
+        showToast('Apply failed: ' + error.message, 'error', 'pl-toast');
+        return;
+      }
+
+      appsByDriveId[drive.id] = data;
+      btn.textContent = 'Applied ✓';
+      btn.className = 'mt-1 min-h-10 rounded bg-light-success-container text-light-on-success-container font-body text-label-sm';
+      showToast(drive.company_name + ' mein apply ho gaya!', 'success', 'pl-toast');
+    }
+
+    function renderPlacementMessages(msgs) {
+      const list = document.getElementById('st-messages-list');
       list.replaceChildren();
+      if (msgs.length === 0) {
+        list.appendChild(makeEl('p', 'font-body text-body-sm text-light-on-surface-variant', 'Abhi koi message nahi aaya hai.'));
+        return;
+      }
+
+      msgs.forEach(m => {
+        const card = makeEl('article', 'p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant shadow-sm flex flex-col gap-gutter-xs');
+        const head = makeEl('div', 'flex items-center justify-between');
+        head.append(
+          makeEl('span', 'font-body text-label-sm text-light-primary', 'Placement Cell Message'),
+          makeEl('span', 'font-mono text-body-sm text-light-on-surface-variant', formatDate(m.created_at))
+        );
+        card.append(head, makeEl('p', 'font-body text-body-md text-light-on-surface whitespace-pre-line', m.body));
+
+        const confirmBtn = makeEl(
+          'button',
+          m.is_read
+            ? 'self-start px-gutter-md py-1 rounded bg-light-success-container text-light-on-success-container font-body text-label-sm'
+            : 'self-start px-gutter-md py-1 rounded bg-light-primary text-light-on-primary font-body text-label-sm',
+          m.is_read ? 'Confirmed ✓' : 'Confirm Attendance'
+        );
+        confirmBtn.type = 'button';
+        confirmBtn.disabled = Boolean(m.is_read);
+        if (!m.is_read) {
+          confirmBtn.addEventListener('click', async () => {
+            confirmBtn.disabled = true;
+            const { error } = await sb.from('messages').update({ is_read: true }).eq('id', m.id);
+            if (!error) {
+              confirmBtn.textContent = 'Confirmed ✓';
+              confirmBtn.className = 'self-start px-gutter-md py-1 rounded bg-light-success-container text-light-on-success-container font-body text-label-sm';
+            } else {
+              confirmBtn.disabled = false;
+            }
+          });
+        }
+        card.appendChild(confirmBtn);
+        list.appendChild(card);
+      });
+    }
+
+    // ==================== NOTICES, FEEDBACK & TEACHERS ====================
+    async function loadNotices() {
+      const list = document.getElementById('st-notices-list');
+      const { data, error } = await sb
+        .from('notices')
+        .select('*')
+        .order('created_at', { ascending: false })
+        .limit(30);
+
+      list.replaceChildren();
+      if (error) {
+        list.appendChild(makeEl('p', 'font-body text-body-sm text-light-error', 'Notices load failed: ' + error.message));
+        return;
+      }
+
+      const relevant = (data || []).filter(n => {
+        const bOk = !n.target_branch || n.target_branch === studentProfile.branch;
+        const sOk = !n.target_section || n.target_section === 'ALL' || n.target_section === studentProfile.section;
+        return bOk && sOk;
+      });
+
       if (relevant.length === 0) {
-        list.appendChild(makeEl('p', 'p-gutter-md rounded-lg bg-light-surface-container-low border border-light-outline-variant font-body text-body-sm text-light-on-surface-variant text-center', 'Abhi koi notice nahi hai.'));
+        list.appendChild(makeEl('p', 'font-body text-body-sm text-light-on-surface-variant', 'Abhi koi notice nahi hai.'));
         return;
       }
 
       relevant.forEach(n => {
         const card = makeEl('article', 'p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant shadow-sm flex flex-col gap-gutter-xs');
-        const header = makeEl('div', 'flex items-center justify-between gap-2');
-        const isBranchNotice = Boolean(n.target_branch);
-        const badgeText = isBranchNotice ? (n.target_branch + ' Dept') : 'Campus Notice';
-        const badgeCls = isBranchNotice
-          ? 'px-gutter-sm py-0.5 rounded-full bg-light-primary text-light-on-primary font-body text-label-sm'
-          : 'px-gutter-sm py-0.5 rounded-full bg-light-gold-container text-light-on-gold-container font-body text-label-sm';
-
-        header.append(
-          makeEl('span', badgeCls, badgeText),
+        const head = makeEl('div', 'flex items-center justify-between gap-2');
+        const scope = n.target_branch ? (n.target_branch + ' • Sec ' + (n.target_section || 'ALL')) : 'Campus Wide';
+        head.append(
+          makeEl('span', 'px-gutter-sm py-0.5 rounded-full bg-light-surface-variant text-light-primary font-body text-label-sm', scope),
           makeEl('span', 'font-mono text-body-sm text-light-on-surface-variant', formatDate(n.created_at))
         );
-        card.append(
-          header,
-          makeEl('h3', 'font-title text-title-md text-light-on-surface', n.title),
-          makeEl('p', 'font-body text-body-md text-light-on-surface-variant whitespace-pre-line', n.body)
-        );
+        card.append(head, makeEl('h3', 'font-title text-title-md text-light-on-surface', n.title), makeEl('p', 'font-body text-body-sm text-light-on-surface-variant whitespace-pre-line', n.body));
         list.appendChild(card);
       });
     }
 
-    async function submitFeedback(e) {
+    async function submitStudentFeedback(e) {
       e.preventDefault();
-      const message = document.getElementById('fb-message').value.trim();
       const category = document.getElementById('fb-category').value;
-      if (!message) {
-        showToast('Feedback message likhein.', 'error', 'fb-status');
-        return;
-      }
+      const message = document.getElementById('fb-message').value.trim();
+      if (!message) return;
 
       const btn = document.getElementById('fb-submit-btn');
       btn.disabled = true;
@@ -850,303 +1213,102 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           message: message
         });
         if (error) {
-          showToast('Feedback send failed: ' + error.message, 'error', 'fb-status');
+          showToast('Feedback failed: ' + error.message, 'error', 'fb-toast');
           return;
         }
         document.getElementById('fb-message').value = '';
-        showToast('Feedback submitted to ' + (currentProfile.branch || '') + ' HOD!', 'success', 'fb-status');
+        showToast('Feedback HOD ko bhej diya gaya hai!', 'success', 'fb-toast');
       } finally {
         btn.disabled = false;
       }
     }
 
     async function loadTeachers() {
-      const list = document.getElementById('teachers-list');
-      if (!currentProfile.branch) {
-        list.replaceChildren(makeEl('p', 'col-span-full p-gutter-md rounded-lg bg-light-surface-container-low border border-light-outline-variant font-body text-body-sm text-light-on-surface-variant text-center', 'Aapki branch profile mein set nahi hai.'));
-        return;
-      }
-
       const { data, error } = await sb
         .from('profiles')
         .select('id, full_name, role, branch, section, phone, photo_url')
-        .eq('branch', currentProfile.branch)
+        .eq('branch', studentProfile.branch)
         .in('role', ['hod', 'teacher'])
         .eq('approval_status', 'approved');
 
       if (error) {
-        list.replaceChildren(makeEl('p', 'col-span-full font-body text-body-sm text-light-error', 'Faculty load failed: ' + error.message));
+        document.getElementById('st-teachers-list').replaceChildren(makeEl('p', 'font-body text-body-sm text-light-error', 'Faculty load failed: ' + error.message));
         return;
       }
+      teachersCache = data || [];
+      renderTeachers();
+    }
 
-      const faculty = (data || []).sort((a, b) => (a.role === 'hod' ? -1 : 1) - (b.role === 'hod' ? -1 : 1));
+    function filterTeachers(q) {
+      teacherQuery = String(q || '').toLowerCase().trim();
+      renderTeachers();
+    }
+
+    function renderTeachers() {
+      const list = document.getElementById('st-teachers-list');
       list.replaceChildren();
-      if (faculty.length === 0) {
-        list.appendChild(makeEl('p', 'col-span-full p-gutter-md rounded-lg bg-light-surface-container-low border border-light-outline-variant font-body text-body-sm text-light-on-surface-variant text-center', 'Is department mein abhi koi faculty listed nahi hai.'));
+      const filtered = teachersCache.filter(t => {
+        if (!teacherQuery) return true;
+        return [t.full_name, t.role, t.branch, t.section].join(' ').toLowerCase().includes(teacherQuery);
+      });
+
+      if (filtered.length === 0) {
+        list.appendChild(makeEl('p', 'col-span-full font-body text-body-sm text-light-on-surface-variant', 'Koi faculty member nahi mila.'));
         return;
       }
 
-      faculty.forEach(f => {
+      filtered.forEach(t => {
         const card = makeEl('article', 'p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant shadow-sm flex items-center justify-between gap-gutter-sm');
         const left = makeEl('div', 'flex items-center gap-gutter-md min-w-0');
-
-        const avatarWrap = makeEl('div', 'w-12 h-12 shrink-0 rounded-full overflow-hidden border border-light-outline-variant bg-light-surface-container-high flex items-center justify-center text-light-primary');
-        if (f.photo_url) {
+        const av = makeEl('div', 'w-11 h-11 shrink-0 rounded-full overflow-hidden bg-light-surface-container-high flex items-center justify-center text-light-primary');
+        if (t.photo_url) {
           const img = makeEl('img', 'w-full h-full object-cover');
-          img.src = f.photo_url;
-          img.alt = f.full_name || 'Faculty';
-          img.onerror = () => {
-            avatarWrap.replaceChildren(makeEl('span', 'material-symbols-outlined text-[22px]', 'person'));
-          };
-          avatarWrap.appendChild(img);
+          img.src = t.photo_url;
+          img.alt = t.full_name || 'Faculty';
+          img.onerror = () => { av.replaceChildren(makeEl('span', 'material-symbols-outlined text-[20px]', 'person')); };
+          av.appendChild(img);
         } else {
-          const fallbackIcon = makeEl('span', 'material-symbols-outlined text-[22px]', 'person');
-          fallbackIcon.setAttribute('aria-hidden', 'true');
-          avatarWrap.appendChild(fallbackIcon);
+          av.appendChild(makeEl('span', 'material-symbols-outlined text-[20px]', 'person'));
         }
 
-        const meta = makeEl('div', 'flex flex-col min-w-0');
-        meta.appendChild(makeEl('h3', 'font-title text-title-md text-light-on-surface truncate', f.full_name || 'Faculty'));
-        const roleLabel = f.role === 'hod'
-          ? ('HOD • ' + (f.branch || '') + ' Department')
-          : ('Faculty • ' + (f.branch || '') + (f.section && f.section !== 'ALL' ? ' (Sec ' + f.section + ')' : ''));
-        meta.appendChild(makeEl('span', f.role === 'hod' ? 'font-body text-body-sm text-light-primary truncate' : 'font-body text-body-sm text-light-on-surface-variant truncate', roleLabel));
-        if (f.phone) {
-          meta.appendChild(makeEl('span', 'font-mono text-body-sm text-light-on-surface-variant truncate', f.phone));
-        }
-
-        left.append(avatarWrap, meta);
+        const info = makeEl('div', 'flex flex-col min-w-0');
+        info.append(
+          makeEl('h3', 'font-title text-title-md text-light-on-surface truncate', t.full_name || 'Faculty'),
+          makeEl('span', 'font-body text-body-sm text-light-primary truncate', (t.role === 'hod' ? 'HOD' : 'Faculty') + ' • ' + (t.branch || ''))
+                );
+        if (t.phone) info.appendChild(makeEl('span', 'font-mono text-body-sm text-light-on-surface-variant truncate', t.phone));
+        left.append(av, info);
         card.appendChild(left);
 
-        if (f.phone) {
-          const safeTel = String(f.phone).replace(/[^0-9+]/g, '');
-          if (safeTel) {
-            const callLink = makeEl('a', 'w-10 h-10 shrink-0 rounded-full bg-light-success-container text-light-on-success-container flex items-center justify-center');
-            callLink.href = 'tel:' + safeTel;
-            callLink.setAttribute('aria-label', 'Call ' + (f.full_name || 'Faculty'));
-            const callIcon = makeEl('span', 'material-symbols-outlined text-[20px]', 'call');
-            callIcon.setAttribute('aria-hidden', 'true');
-            callLink.appendChild(callIcon);
-            card.appendChild(callLink);
+        if (t.phone) {
+          const tel = String(t.phone).replace(/[^0-9+]/g, '');
+          if (tel) {
+            const callA = makeEl('a', 'w-9 h-9 shrink-0 rounded-full bg-light-success-container text-light-on-success-container flex items-center justify-center');
+            callA.href = 'tel:' + tel;
+            callA.appendChild(makeEl('span', 'material-symbols-outlined text-[18px]', 'call'));
+            card.appendChild(callA);
           }
         }
-
         list.appendChild(card);
       });
-    }
-
-    async function loadPlacementData() {
-      const [drivesRes, appsRes, msgsRes] = await Promise.all([
-        sb.from('drives').select('*').eq('status', 'active').order('created_at', { ascending: false }),
-        sb.from('applications').select('*').eq('student_id', currentUser.id),
-        sb.from('messages').select('*').eq('recipient_id', currentUser.id).order('created_at', { ascending: false })
-      ]);
-
-      if (drivesRes.error || appsRes.error || msgsRes.error) {
-        const errMsg = (drivesRes.error || appsRes.error || msgsRes.error).message;
-        showToast('Placement data load failed: ' + errMsg, 'error', 'drives-status');
-      }
-
-      drivesCache = drivesRes.data || [];
-      appsMap = {};
-      (appsRes.data || []).forEach(a => { appsMap[a.drive_id] = a; });
-
-      renderSelectedBanner();
-      renderTpMessages(msgsRes.data || []);
-      renderDrivesList();
-    }
-
-    function renderSelectedBanner() {
-      const banner = document.getElementById('selected-banner');
-      const selectedHits = drivesCache.filter(d => appsMap[d.id] && appsMap[d.id].status === 'selected');
-      const shortlistedHits = drivesCache.filter(d => appsMap[d.id] && appsMap[d.id].status === 'shortlisted');
-      const hits = selectedHits.length > 0 ? selectedHits : shortlistedHits;
-
-      if (hits.length === 0) {
-        banner.hidden = true;
-        return;
-      }
-
-      const isFinalSelected = selectedHits.length > 0;
-      const names = hits.map(d => d.company_name + ' (' + d.role_title + ')').join(', ');
-      banner.hidden = false;
-      banner.replaceChildren();
-
-      const top = makeEl('div', 'flex items-center gap-gutter-xs');
-      const vIcon = makeEl('span', 'material-symbols-outlined text-[20px]', 'verified');
-      vIcon.setAttribute('aria-hidden', 'true');
-      top.append(vIcon, makeEl('h2', 'font-title text-title-md', isFinalSelected ? 'Your Resume is Selected!' : 'Your Resume is Shortlisted!'));
-      banner.append(
-        top,
-        makeEl('p', 'font-body text-body-sm', (isFinalSelected ? 'Selected for ' : 'Shortlisted for ') + names + '. Placement Cell ke messages neeche check karein.')
-      );
-    }
-
-    function renderTpMessages(messages) {
-      const list = document.getElementById('tp-messages-list');
-      list.replaceChildren();
-      messages.forEach(m => {
-        const card = makeEl('article', 'p-gutter-md rounded-lg bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-xs');
-        const head = makeEl('div', 'flex items-center justify-between gap-2');
-        head.append(
-          makeEl('span', 'font-body text-label-sm text-light-primary', 'Message from T&P / Campus'),
-          makeEl('span', 'font-mono text-body-sm text-light-on-surface-variant', formatDate(m.created_at))
-        );
-        card.append(head, makeEl('p', 'font-body text-body-sm text-light-on-surface whitespace-pre-line', m.body));
-
-        const ackBtn = makeEl('button', 'self-start px-gutter-md py-1.5 rounded bg-light-primary text-light-on-primary font-body text-label-sm disabled:opacity-60', m.is_read ? 'Attendance Confirmed ✓' : 'Confirm Attendance');
-        ackBtn.type = 'button';
-        ackBtn.disabled = Boolean(m.is_read);
-        ackBtn.addEventListener('click', async () => {
-          ackBtn.disabled = true;
-          const { error } = await sb.rpc('mark_message_read', { p_message_id: m.id });
-          if (error) {
-            ackBtn.disabled = false;
-            showToast('Update failed: ' + error.message, 'error', 'drives-status');
-            return;
-          }
-          ackBtn.textContent = 'Attendance Confirmed ✓';
-        });
-        card.appendChild(ackBtn);
-        list.appendChild(card);
-      });
-    }
-
-    async function saveCgpaAndCheck() {
-      const val = parseFloat(document.getElementById('cgpa-input').value);
-      if (Number.isNaN(val) || val < 0 || val > 10) {
-        showToast('CGPA 0.00 se 10.00 ke beech enter karein.', 'error', 'cgpa-status');
-        return;
-      }
-
-      const rounded = Number(val.toFixed(2));
-      const btn = document.getElementById('cgpa-save-btn');
-      btn.disabled = true;
-      try {
-        const { error } = await sb.from('profiles').update({ cgpa: rounded }).eq('id', currentUser.id);
-        if (error) {
-          showToast('CGPA save failed: ' + error.message, 'error', 'cgpa-status');
-          return;
-        }
-        currentProfile.cgpa = rounded;
-        document.getElementById('cgpa-pill').textContent = 'CGPA: ' + rounded.toFixed(2);
-        document.getElementById('cgpa-input').value = rounded.toFixed(2);
-        renderDrivesList();
-        showToast('CGPA saved & eligibility refreshed!', 'success', 'cgpa-status');
-      } finally {
-        btn.disabled = false;
-      }
-    }
-
-    function renderDrivesList() {
-      const list = document.getElementById('drives-list');
-      list.replaceChildren();
-
-      if (drivesCache.length === 0) {
-        list.appendChild(makeEl('p', 'col-span-full p-gutter-md rounded-lg bg-light-surface-container-low border border-light-outline-variant font-body text-body-sm text-light-on-surface-variant text-center', 'Abhi koi active placement drive nahi hai.'));
-        return;
-      }
-
-      const studentCgpa = Number(currentProfile.cgpa || 0);
-      const studentBranch = (currentProfile.branch || '').toUpperCase();
-
-      drivesCache.forEach(d => {
-        const minCgpa = Number(d.min_cgpa || 0);
-        const branches = Array.isArray(d.eligible_branches) ? d.eligible_branches.map(b => String(b).toUpperCase()) : [];
-        const branchOk = branches.length === 0 || branches.includes('ALL') || branches.includes(studentBranch);
-        const cgpaOk = studentCgpa >= minCgpa;
-        const isEligible = branchOk && cgpaOk;
-        const app = appsMap[d.id] || null;
-
-        const card = makeEl('article', 'p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant shadow-sm flex flex-col gap-gutter-sm');
-        const top = makeEl('div', 'flex items-start justify-between gap-gutter-sm');
-        const info = makeEl('div', 'flex flex-col min-w-0');
-        info.appendChild(makeEl('h3', 'font-title text-title-md text-light-on-surface truncate', d.company_name + ' — ' + d.role_title));
-        const metaParts = [];
-        if (d.package_lpa) metaParts.push(d.package_lpa);
-        metaParts.push('Min CGPA: ' + minCgpa.toFixed(2));
-        if (d.deadline) metaParts.push('Due: ' + formatDate(d.deadline));
-        info.appendChild(makeEl('span', 'font-mono text-body-sm text-light-on-surface-variant', metaParts.join(' • ')));
-
-        const badge = makeEl('span', isEligible
-          ? 'shrink-0 px-gutter-sm py-0.5 rounded-full bg-light-success-container text-light-on-success-container font          -body text-label-sm',
-          isEligible ? 'Eligible' : 'Not Eligible');
-
-        top.append(info, badge);
-        card.appendChild(top);
-
-        if (d.description) {
-          card.appendChild(makeEl('p', 'font-body text-body-sm text-light-on-surface-variant', d.description));
-        }
-
-        if (app) {
-          const statusLabel = 'Status: ' + app.status.charAt(0).toUpperCase() + app.status.slice(1);
-          const statusCls = (app.status === 'rejected')
-            ? 'w-full min-h-10 rounded bg-light-error-container text-light-on-error-container font-body text-label-sm flex items-center justify-center'
-            : 'w-full min-h-10 rounded bg-light-success-container text-light-on-success-container font-body text-label-sm flex items-center justify-center';
-          card.appendChild(makeEl('div', statusCls, statusLabel));
-        } else if (isEligible) {
-          const applyBtn = makeEl('button', 'w-full min-h-10 rounded bg-light-primary text-light-on-primary font-body text-label-lg disabled:opacity-60', 'Apply & Check Eligibility');
-          applyBtn.type = 'button';
-          applyBtn.addEventListener('click', () => applyToDrive(d, applyBtn));
-          card.appendChild(applyBtn);
-        } else {
-          const reasons = [];
-          if (!cgpaOk) reasons.push('Requires minimum ' + minCgpa.toFixed(2) + ' CGPA (Your CGPA: ' + studentCgpa.toFixed(2) + ')');
-          if (!branchOk) reasons.push('Allowed branches: ' + branches.join(', '));
-          card.appendChild(makeEl('p', 'font-body text-body-sm text-light-on-error-container bg-light-error-container/50 p-gutter-sm rounded', 'Reason: ' + reasons.join(' • ')));
-        }
-
-        list.appendChild(card);
-      });
-    }
-
-    async function applyToDrive(drive, btn) {
-      const latestResume = getLatestSpecialDoc('resume');
-      btn.disabled = true;
-      try {
-        const { data, error } = await sb
-          .from('applications')
-          .insert({
-            drive_id: drive.id,
-            student_id: currentUser.id,
-            resume_doc_id: latestResume ? latestResume.id : null,
-            status: 'applied'
-          })
-          .select()
-          .single();
-
-        if (error) {
-          btn.disabled = false;
-          showToast('Apply failed: ' + error.message, 'error', 'drives-status');
-          return;
-        }
-        appsMap[drive.id] = data;
-        showToast('Applied to ' + drive.company_name + '!', 'success', 'drives-status');
-        renderSelectedBanner();
-        renderDrivesList();
-      } catch (err) {
-        btn.disabled = false;
-        showToast('Apply failed. Dobara try karein.', 'error', 'drives-status');
-      }
     }
 
     document.addEventListener('DOMContentLoaded', async () => {
       sb = window.supabaseClient || null;
       if (!sb) {
-        window.location.href = LOGIN_URL;
+        window.location.replace(LOGIN_URL);
         return;
       }
 
       sb.auth.onAuthStateChange((event) => {
         if (event === 'SIGNED_OUT') {
-          window.location.href = LOGIN_URL;
+          window.location.replace(LOGIN_URL);
         }
       });
 
       const { data: { session } } = await sb.auth.getSession();
       if (!session || !session.user) {
-        window.location.href = LOGIN_URL;
+        window.location.replace(LOGIN_URL);
         return;
       }
       currentUser = session.user;
@@ -1158,22 +1320,14 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         .single();
 
       if (error || !profile || profile.role !== 'student' || profile.approval_status !== 'approved') {
-        window.location.href = LOGIN_URL;
+        window.location.replace(LOGIN_URL);
         return;
       }
 
-      currentProfile = profile;
-      renderProfile();
-      await Promise.all([
-        loadDocs(),
-        loadNotices(),
-        loadTeachers(),
-        loadPlacementData()
-      ]);
+      studentProfile = profile;
+      renderStudentProfile();
+      await Promise.all([loadStudentDocs(), loadPlacementData(), loadNotices(), loadTeachers()]);
     });
   </script>
 </body>
 </html>
-
-
-      
